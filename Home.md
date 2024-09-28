@@ -78,7 +78,7 @@ BrandoLang uses a **hierarchical taxonomy** to categorise brand elements, making
 | Visual Identity    | Guidelines for logos, colors, typography, and imagery.  |
 | Verbal Identity    | Tone of voice, vocabulary, copywriting rules, and storytelling principles. |
 | Application        | Instructions for applying brand elements across different platforms. |
-| AI Generator       | Prompts, quality assurance, validation rules and compliance for AI-generated content. |
+| Generative AI      | Prompts, quality assurance, validation rules and compliance for AI-generated content. |
 
 ## **Extending BrandoLang**
 
