@@ -53,6 +53,7 @@ As more brands leverage AI for content creation, ensuring that these systems adh
 - **Prompt Templates**: Predefined instructions for generating branded content.
 - **Quality Assurance**: Checks for tone, style, and visual consistency.
 - **Validation Tools**: Tools and techniques to ensure content meets brand standards.
+- **Compliance Audit**: Auditing and tracking tools for IP an privacy tracking.
 
 ## **How Does BrandoLang Work?**
 
