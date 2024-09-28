@@ -2,7 +2,7 @@
 
 This page provides a detailed description of the **BrandoLang Syntax**, helping you understand how to read or author brand guidelines effectively. The **BrandoLang language** is designed to be straightforward, allowing brand managers, designers, copywriters, and AI systems to work seamlessly with brand guidelines. 
 
-BrandoLang is primarily written in **YAML** format, chosen for its readability and flexibility in handling complex brand structures and elements.
+BrandoLang is primarily written in **YAML** format but also , chosen for its readability and flexibility in handling complex brand structures and elements.
 
 ## **YAML: The Building Block of BrandoLang**
 
@@ -125,4 +125,4 @@ organisation:
 
 ## **Final Thoughts**
 
-The BrandoLang syntax is intentionally designed to be **simple, clear**, and **intuitive**. Whether you're defining brand elements for human creators or configuring settings for AI content generation, the BrandoLang syntax ensures that your brand guidelines are **accurately captured** and **effectively implemented** across all touchpoints.
+The BrandoLang syntax is intentionally designed to be **simple, clear**, and **intuitive**. Whether you're defining brand elements for human creators or configuring settings for AI content generation, the BrandoLang syntax ensures that your brand guidelines are **accurately captured** and **effectively implemented** across all touch points.
