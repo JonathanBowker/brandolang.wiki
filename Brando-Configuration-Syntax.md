@@ -126,9 +126,3 @@ organisation:
 ## **Final Thoughts**
 
 The BrandoLang syntax is intentionally designed to be **simple, clear**, and **intuitive**. Whether you're defining brand elements for human creators or configuring settings for AI content generation, the BrandoLang syntax ensures that your brand guidelines are **accurately captured** and **effectively implemented** across all touchpoints.
-
-For more information on working with BrandoLang, explore the full **BrandoLang Documentation** and **Taxonomy Guide**.
-
----
-
-This guide explains how to use **BrandoLang Syntax** effectively, making it easy for brand managers, designers, and AI systems to understand and apply brand guidelines consistently.
