@@ -47,7 +47,7 @@ The Application section details how brand elements are applied across different 
 - **Digital Platforms**: Guidelines for website design, app interfaces, and email signatures.
 - **Internal Communications**: Templates for employee emails, memos, and internal presentations.
 
-### 5. **AI Generator Guidelines**
+### 5. **Generative AI**
 As more brands leverage AI for content creation, ensuring that these systems adhere to brand guidelines is crucial. The AI Generator Guidelines provide a framework for **prompt templates, quality assurance**, and **validation rules**, ensuring that AI-generated content aligns with the brand's identity.
 
 - **Prompt Templates**: Predefined instructions for generating branded content.
