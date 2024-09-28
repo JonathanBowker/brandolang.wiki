@@ -1,4 +1,4 @@
-# **BrandoLang: The Standard Language for Brand Guidelines**
+# **Overview: The Standard Language for Brand Guidelines**
 
 **BrandoLang** is a high-level **description language** designed specifically for capturing, managing, and applying brand guidelines. It provides a **structured vocabulary** and **taxonomy** that enables brands to maintain **consistency, clarity, and control** over their identity across different touchpoints, whether it's for AI-generated content, design assets, or marketing materials.
 
