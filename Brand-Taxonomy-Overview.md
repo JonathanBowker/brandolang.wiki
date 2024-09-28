@@ -62,7 +62,7 @@ The **Application** category outlines how brand elements are used across various
 | `digital_platforms`           | Object            | Guidelines for applying brand elements on websites, mobile apps, and other digital interfaces. |
 | `internal_communications`     | Object            | Templates and styles for internal documents and communications. |
 
-### **5. AI Generator Guidelines**
+### **5. Generative AI**
 
 The **AI Generator Guidelines** category ensures that AI-generated content adheres to the brand’s standards. This includes **prompt templates, quality assurance checks**, and **visual rules** for AI-generated content.
 
@@ -168,7 +168,3 @@ The BrandoLang Taxonomy provides a robust, flexible, and structured approach to 
  AI-driven outputs.
 
 By using the BrandoLang Taxonomy, you ensure that your brand’s guidelines are always clear, organised, and ready to be implemented, no matter how your brand evolves over time.
-
----
-
-This guide offers a comprehensive overview of the **BrandoLang Taxonomy**, explaining how it serves as the backbone for structuring and managing brand guidelines in a consistent, scalable, and easily integrated manner.
