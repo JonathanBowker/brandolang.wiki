@@ -48,7 +48,7 @@ The Application section details how brand elements are applied across different 
 - **Internal Communications**: Templates for employee emails, memos, and internal presentations.
 
 ### 5. **Generative AI**
-As more brands leverage AI for content creation, ensuring that these systems adhere to brand guidelines is crucial. The AI Generator Guidelines provide a framework for **prompt templates, quality assurance**, and **validation rules**, ensuring that AI-generated content aligns with the brand's identity.
+As more brands leverage AI for content creation, ensuring that these systems adhere to brand guidelines is crucial. The Generative AI Guidelines provide a framework for **prompt templates, quality assurance**, and **validation rules**, ensuring that AI-generated content aligns with the brand's identity.
 
 - **Prompt Templates**: Predefined instructions for generating branded content.
 - **Quality Assurance**: Checks for tone, style, and visual consistency.
