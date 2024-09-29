@@ -204,9 +204,9 @@ application:
 - **Maintain Clarity**: Use clear and concise descriptions for each data use category to avoid ambiguity.
 - **Regularly Update**: As your brand expands, review and update data uses to accommodate new channels and applications.
 
-## **Example of a Complete BrandoLang Data Use Configuration**
+### **Example of a Complete BrandoLang Data Use Configuration**
 
-### **YAML Example for Humans**
+#### **YAML Example for Humans**
 ```yaml
 visual:
   logo:
@@ -228,7 +228,7 @@ application:
       caption_tone: "Friendly and engaging, with a touch of humour."
 ```
 
-### **JSON Equivalent for Machines**
+#### **JSON Equivalent for Machines**
 ```json
 {
   "visual": {
