@@ -22,8 +22,8 @@ The **Research** category hold research information from the 3Cs framework or st
 
 | **Field**                     | **Type**          | **Description**                                            |
 |-------------------------------|-------------------|----------------------------------------------------------|
-| `customer`                    | Object            | Customers details - needs, preferences, demographics, and pain points etc.|
-| `competitor`                  | Object.           | Competitor Information - strengths, weaknesses, market positioning, USPs etc.|
+| `customers`                    | Object            | Customers details - needs, preferences, demographics, and pain points etc.|
+| `competitors`                  | Object.           | Competitor Information - strengths, weaknesses, market positioning, USPs etc.|
 | `company`                     | Object.           | Company Details - strengths, weaknesses, competencies, propositions, attributes etc. |
 
 
