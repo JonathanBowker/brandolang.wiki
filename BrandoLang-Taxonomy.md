@@ -45,7 +45,7 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 | `functional_benefits`     | Array of Strings     | The practical and tangible benefits that the brand offers to its customers. |
 | `key_messages`            | Array of Strings     | The main points or messages that the brand wants to communicate consistently across all platforms. |
 
-### **Expanded Table for Brand Strategy**
+### **Extended Table for Brand Strategy**
 
 | **Label**                               | **Parent Key**        | **Description**                                                    |
 |-----------------------------------------|-----------------------|--------------------------------------------------------------------|
@@ -76,30 +76,59 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 
 The **Visual Identity** category covers all the elements that define how your brand looks and feels. This includes **logos, colours, typography**, and **imagery styles**, ensuring that your brand is represented visually in a consistent and recognisable way.
 
-| **Label**                               | **Parent Key**        | **Description**                                                    |
-|-----------------------------------------|-----------------------|--------------------------------------------------------------------|
-| `visual_identity.logo`                  | visual_identity       | Details and rules for using the brand's logos, including primary, secondary, monochrome, and icon versions. |
-| `visual_identity.colours`               | visual_identity       | The brand's official colour palette, with hex codes, RGB values, CMYK values, and usage guidelines for digital and print. |
-| `visual_identity.typography`            | visual_identity       | Specifications for the brand's fonts, sizes, styles, line heights, and spacing for headings, body text, and captions. |
-| `visual_identity.imagery`               | visual_identity       | Guidelines for photography, illustrations, and other imagery styles that represent the brand’s visual identity. |
-| `visual_identity.photography`           | visual_identity       | Comprehensive guidelines for how photography should represent the brand, including style, composition, lighting, subjects, and post-processing techniques. |
-| `visual_identity.iconography`           | visual_identity       | Rules and specifications for using icons, including sizes, styles, colours, and contexts of use. |
-| `visual_identity.patterns_and_textures` | visual_identity       | Approved patterns, textures, and background elements, with details on how to apply them across brand materials. |
-| `visual_identity.animations_and_motion` | visual_identity       | Guidelines for using animations and motion graphics, including styles, transition effects, and animation speed. |
-| `visual_identity.illustrations`         | visual_identity       | Details about the brand's illustration style, including line weights, colours, and subject matter. |
-| `visual_identity.infographics`          | visual_identity       | Rules for creating infographics, including colour schemes, typography, icon usage, and data representation styles. |
-| `visual_identity.layout_and_grids`      | visual_identity       | Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials. |
-| `visual_identity.buttons_and_ctas`      | visual_identity       | Specifications for button styles, call-to-action (CTA) elements, hover effects, and interaction states. |
-| `visual_identity.charts_and_graphs`     | visual_identity       | Instructions for maintaining consistency in data visualisations, including colour schemes and fonts. |
-| `visual_identity.backgrounds`           | visual_identity       | Approved background styles, colours, gradients, and patterns that can be used in brand materials. |
-| `visual_identity.video_style`           | visual_identity       | Guidelines for video content, including video resolution, frame rates, and overlay styles for branded video production. |
-| `visual_identity.borders_and_lines`     | visual_identity       | Rules for using borders, lines, and dividers, including thickness, colour, and style. |
-| `visual_identity.shadow_and_lighting`   | visual_identity       | Guidelines for applying shadows and lighting effects to maintain consistency in visual identity. |
-| `visual_identity.image_filters`         | visual_identity       | Specifications for using filters and overlays on imagery to ensure visual consistency. |
-| `visual_identity.watermarks`            | visual_identity       | Instructions on how and where to apply watermarks to protect brand assets. |
-| `visual_identity.3d_elements`           | visual_identity       | Guidelines for incorporating 3D elements, including style, colours, and how they interact with other visual elements. |
-| `visual_identity.brand_environment_designs` | visual_identity   | Standards for representing the brand identity in physical spaces like office designs, event booths, and retail stores. |
-| `visual_identity.icon_sets`             | visual_identity       | Details about specific icon sets used by the brand, including styles, sizes, and usage contexts. |
+
+| **Field**                   | **Type**   | **Description**                                                    |
+|-----------------------------|------------|--------------------------------------------------------------------|
+| `logo`                      | Object     | Details and rules for using the brand's logos, including primary, secondary, monochrome, and icon versions. |
+| `colours`                   | Object     | The brand's official colour palette, with hex codes, RGB values, CMYK values, and usage guidelines for digital and print applications. |
+| `typography`                | Object     | Specifications for the brand's fonts, including sizes, styles, line heights, and spacing for headings, body text, and captions. |
+| `imagery`                   | Object     | Guidelines for photography, illustrations, and other imagery styles that represent the brand’s visual identity. |
+| `photography`               | Object     | Comprehensive guidelines for how photography should represent the brand, including style, composition, lighting, subjects, and post-processing techniques. |
+| `iconography`               | Object     | Rules and specifications for using icons, including sizes, styles, colours, and contexts of use. |
+| `patterns_and_textures`     | Object     | Approved patterns, textures, and background elements, with details on how to apply them across various brand materials. |
+| `animations_and_motion`     | Object     | Guidelines for using animations and motion graphics, including preferred styles, transition effects, and animation speed. |
+| `illustrations`             | Object     | Details about the brand's illustration style, including line weights, colours, and subject matter. |
+| `infographics`              | Object     | Rules for creating infographics, including colour schemes, typography, icon usage, and data representation styles. |
+| `layout_and_grids`          | Object     | Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials. |
+| `buttons_and_ctas`          | Object     | Specifications for button styles, call-to-action (CTA) elements, hover effects, and interaction states. |
+| `charts_and_graphs`         | Object     | Instructions for maintaining consistency in data visualisations, including colour schemes, fonts, and line styles. |
+| `backgrounds`               | Object     | Approved background styles, colours, gradients, and patterns that can be used in brand materials. |
+| `video_style`               | Object     | Guidelines for video content, including video resolution, frame rates, overlay styles, and overall branding in videos. |
+| `borders_and_lines`         | Object     | Rules for using borders, lines, and dividers, including thickness, colour, and style. |
+| `shadow_and_lighting`       | Object     | Guidelines for applying shadows and lighting effects to maintain a consistent visual identity. |
+| `image_filters`             | Object     | Specifications for using filters and overlays on imagery to ensure consistency in visual tone. |
+| `watermarks`                | Object     | Instructions on how and where to apply watermarks to protect brand assets without overpowering the imagery. |
+| `3d_elements`               | Object     | Guidelines for incorporating 3D elements, including style, colours, and how they interact with other visual elements. |
+| `brand_environment_designs` | Object     | Standards for how the brand identity should be represented in physical spaces like office designs, event booths, and retail stores. |
+| `icon_sets`                 | Object     | Details about specific icon sets used by the brand, including styles, sizes, and usage contexts. |
+
+
+### **Extended Table for Visual Identity**
+
+| **Label**                                    | **Parent Key**        | **Description**                                                    |
+|----------------------------------------------|-----------------------|--------------------------------------------------------------------|
+| `visual_identity.logo`                       | visual_identity       | Details and rules for using the brand's logos, including primary, secondary, monochrome, and icon versions. |
+| `visual_identity.colours`                    | visual_identity       | The brand's official colour palette, with hex codes, RGB values, CMYK values, and usage guidelines for digital and print. |
+| `visual_identity.typography`                 | visual_identity       | Specifications for the brand's fonts, sizes, styles, line heights, and spacing for headings, body text, and captions. |
+| `visual_identity.imagery`                    | visual_identity       | Guidelines for photography, illustrations, and other imagery styles that represent the brand’s visual identity. |
+| `visual_identity.photography`                | visual_identity       | Comprehensive guidelines for how photography should represent the brand, including style, composition, lighting, subjects, and post-processing techniques. |
+| `visual_identity.iconography`                | visual_identity       | Rules and specifications for using icons, including sizes, styles, colours, and contexts of use. |
+| `visual_identity.patterns_and_textures`      | visual_identity       | Approved patterns, textures, and background elements, with details on how to apply them across brand materials. |
+| `visual_identity.animations_and_motion`      | visual_identity       | Guidelines for using animations and motion graphics, including styles, transition effects, and animation speed. |
+| `visual_identity.illustrations`              | visual_identity       | Details about the brand's illustration style, including line weights, colours, and subject matter. |
+| `visual_identity.infographics`               | visual_identity       | Rules for creating infographics, including colour schemes, typography, icon usage, and data representation styles. |
+| `visual_identity.layout_and_grids`           | visual_identity       | Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials. |
+| `visual_identity.buttons_and_ctas`           | visual_identity       | Specifications for button styles, call-to-action (CTA) elements, hover effects, and interaction states. |
+| `visual_identity.charts_and_graphs`          | visual_identity       | Instructions for maintaining consistency in data visualisations, including colour schemes and fonts. |
+| `visual_identity.backgrounds`                | visual_identity       | Approved background styles, colours, gradients, and patterns that can be used in brand materials. |
+| `visual_identity.video_style`                | visual_identity       | Guidelines for video content, including video resolution, frame rates, overlay styles, and overall branding in videos. |
+| `visual_identity.borders_and_lines`          | visual_identity       | Rules for using borders, lines, and dividers, including thickness, colour, and style. |
+| `visual_identity.shadow_and_lighting`        | visual_identity       | Guidelines for applying shadows and lighting effects to maintain consistency in visual identity. |
+| `visual_identity.image_filters`              | visual_identity       | Specifications for using filters and overlays on imagery to ensure visual consistency. |
+| `visual_identity.watermarks`                 | visual_identity       | Instructions on how and where to apply watermarks to protect brand assets without overpowering the imagery. |
+| `visual_identity.3d_elements`                | visual_identity       | Guidelines for incorporating 3D elements, including style, colours, and how they interact with other visual elements. |
+| `visual_identity.brand_environment_designs`  | visual_identity       | Standards for representing the brand identity in physical spaces like office designs, event booths, and retail stores. |
+| `visual_identity.icon_sets`                  | visual_identity       | Details about specific icon sets used by the brand, including styles, sizes, and usage contexts. |
 
 This addition ensures that **photography** is clearly defined and integrated into the broader visual identity guidelines, providing detailed instructions for maintaining a consistent photographic style across all brand touchpoints.
 
@@ -107,55 +136,117 @@ This addition ensures that **photography** is clearly defined and integrated int
 
 The **Verbal Identity** category captures how your brand communicates through language. This includes the brand’s **tone of voice, key vocabulary, storytelling guidelines**, and **boilerplate copy**, ensuring that your messaging is consistent across all written and spoken content.
 
-| **Label**                            | **Parent Key**            | **Description**                                                    |
-|--------------------------------------|---------------------------|--------------------------------------------------------------------|
-| `verbal_identity.tone_of_voice`      | verbal_identity           | Defines how the brand's tone should be expressed in communication across all platforms. |
-| `verbal_identity.key_vocabulary`     | verbal_identity           | Preferred and prohibited terms that align with the brand’s messaging. |
-| `verbal_identity.boilerplate_copy`   | verbal_identity           | Pre-approved text for specific use cases, such as "About Us" sections or product descriptions. |
-| `verbal_identity.storytelling_guidelines` | verbal_identity       | Principles for narrating the brand’s story.                        |
-| `verbal_identity.social_media_guidelines` | verbal_identity       | Rules for using brand tone and messaging on various social media platforms. |
-| `verbal_identity.email_signature_templates` | verbal_identity    | Guidelines for creating consistent email signatures for employees, including sign-offs and taglines. |
-| `verbal_identity.customer_service_scripts` | verbal_identity     | Pre-approved phrases and guidelines for maintaining tone consistency in customer service communication. |
-| `verbal_identity.presentation_speech_guidelines` | verbal_identity | Recommendations for maintaining brand tone in spoken presentations and public speaking engagements. |
-| `verbal_identity.content_pillars`    | verbal_identity           | Core themes or topics that guide all content creation, ensuring alignment with brand values. |
-| `verbal_identity.seo_keywords`       | verbal_identity           | Primary and secondary SEO keywords that should be integrated into brand messaging. |
-| `verbal_identity.advertising_copy_guidelines` | verbal_identity  | Instructions for creating ad copy that aligns with the brand's tone and style. |
-| `verbal_identity.press_release_templates` | verbal_identity      | Pre-defined templates and guidelines for writing brand-consistent press releases. |
-| `verbal_identity.blog_post_tone`     | verbal_identity           | Guidelines for the tone, style, and structure of blog posts.       |
-| `verbal_identity.newsletter_tone`    | verbal_identity           | Guidelines for maintaining tone and style in newsletters and email campaigns. |
-| `verbal_identity.faq_guidelines`     | verbal_identity           | Instructions for maintaining brand tone in frequently asked questions or support documents. |
-| `verbal_identity.video_script_guidelines` | verbal_identity      | Rules for maintaining brand voice in video scripts, voiceovers, or subtitles. |
-| `verbal_identity.podcast_transcription_tone` | verbal_identity   | Guidelines for how tone should be reflected in podcast transcriptions or summaries. |
-| `verbal_identity.testimonial_format` | verbal_identity           | Standardised phrasing and tone for presenting customer testimonials. |
-| `verbal_identity.quotes_and_taglines` | verbal_identity         | Approved quotes, taglines, and short-form messaging that reflect the brand identity. |
-| `verbal_identity.internal_communications_tone` | verbal_identity | Guidelines for tone in internal communications such as emails, memos, and newsletters. |
-| `verbal_identity.external_communications_tone` | verbal_identity | Rules for maintaining brand tone in external communications like PR statements and investor relations. |
+| **Field**                     | **Type**   | **Description**                                                    |
+|-------------------------------|------------|--------------------------------------------------------------------|
+| `tone_of_voice`               | Object     | Defines how the brand's tone should be expressed, including tone descriptors (e.g., friendly, authoritative) and examples. |
+| `key_vocabulary`              | Object     | Preferred and prohibited terms that align with the brand’s messaging, ensuring consistency in language across all content. |
+| `boilerplate_copy`            | Object     | Pre-approved text for specific use cases, such as "About Us" sections, product descriptions, and company overviews. |
+| `storytelling_guidelines`     | Object     | Principles for narrating the brand’s story, ensuring consistent themes, tone, and message delivery. |
+| `social_media_guidelines`     | Object     | Rules for maintaining brand tone and voice across different social media platforms, including hashtags, engagement, and post types. |
+| `email_signature_templates`   | Object     | Templates and guidelines for creating consistent email signatures for employees, including sign-offs, taglines, and contact details. |
+| `customer_service_scripts`    | Object     | Pre-approved phrases and guidelines to maintain brand tone during customer interactions, ensuring consistency across phone, email, and chat communications. |
+| `presentation_speech_guidelines` | Object  | Recommendations for maintaining brand tone and vocabulary in spoken presentations, webinars, and public speaking engagements. |
+| `content_pillars`             | Object     | Core themes or topics that guide all content creation, ensuring alignment with the brand's values and messaging strategy. |
+| `seo_keywords`                | Object     | A list of primary and secondary SEO keywords that should be integrated into brand messaging to maintain consistency across digital content. |
+| `advertising_copy_guidelines` | Object     | Instructions for creating ad copy that aligns with the brand's tone, style, and messaging for different advertising platforms. |
+| `press_release_templates`     | Object     | Pre-defined templates and guidelines for writing press releases that accurately reflect the brand's voice and key messages. |
+| `blog_post_tone`              | Object     | Specific guidelines for the tone, style, and structure of blog posts to ensure consistency in long-form content. |
+| `newsletter_tone`             | Object     | Guidelines for maintaining the brand's tone and style in newsletters and email campaigns. |
+| `faq_guidelines`              | Object     | Instructions on how to maintain brand tone and vocabulary in frequently asked questions or support documents. |
+| `video_script_guidelines`     | Object     | Rules for maintaining brand voice and messaging in video scripts, voiceovers, or subtitles. |
+| `podcast_transcription_tone`  | Object     | Guidelines for how the brand's tone should be reflected in podcast transcriptions or summaries. |
+| `testimonial_format`          | Object     | Standardised phrasing and tone for presenting customer testimonials and case studies. |
+| `quotes_and_taglines`         | Object     | Approved quotes, taglines, and short-form messaging that encapsulate the brand’s identity. |
+| `internal_communications_tone` | Object    | Guidelines for how the brand's tone should be reflected in internal communications such as emails, memos, and employee newsletters. |
+| `external_communications_tone` | Object    | Rules for maintaining brand tone in external communications such as PR statements, investor relations, and partnerships. |
+
+
+### **Extended Table for Verbal Identity**
+
+| **Label**                                  | **Parent Key**        | **Description**                                                    |
+|--------------------------------------------|-----------------------|--------------------------------------------------------------------|
+| `verbal_identity.tone_of_voice`            | verbal_identity       | Defines how the brand's tone should be expressed, including descriptors and examples across all communication channels. |
+| `verbal_identity.key_vocabulary`           | verbal_identity       | Preferred and prohibited terms that align with the brand’s messaging, ensuring consistency in language across all content. |
+| `verbal_identity.boilerplate_copy`         | verbal_identity       | Pre-approved text for specific use cases, such as "About Us" sections, product descriptions, and company overviews. |
+| `verbal_identity.storytelling_guidelines`  | verbal_identity       | Principles for narrating the brand’s story, ensuring consistent themes, tone, and message delivery. |
+| `verbal_identity.social_media_guidelines`  | verbal_identity       | Rules for maintaining brand tone and voice across different social media platforms, including hashtags, engagement, and post types. |
+| `verbal_identity.email_signature_templates`| verbal_identity       | Templates and guidelines for creating consistent email signatures for employees, including sign-offs, taglines, and contact details. |
+| `verbal_identity.customer_service_scripts` | verbal_identity       | Pre-approved phrases and guidelines to maintain brand tone during customer interactions. |
+| `verbal_identity.presentation_speech_guidelines` | verbal_identity | Recommendations for maintaining brand tone in spoken presentations, webinars, and public speaking engagements. |
+| `verbal_identity.content_pillars`          | verbal_identity       | Core themes or topics that guide all content creation, ensuring alignment with the brand's values and messaging strategy. |
+| `verbal_identity.seo_keywords`             | verbal_identity       | A list of primary and secondary SEO keywords that should be integrated into brand messaging. |
+| `verbal_identity.advertising_copy_guidelines` | verbal_identity    | Instructions for creating ad copy that aligns with the brand's tone, style, and messaging for different advertising platforms. |
+| `verbal_identity.press_release_templates`  | verbal_identity       | Pre-defined templates and guidelines for writing press releases that reflect the brand's voice and key messages. |
+| `verbal_identity.blog_post_tone`           | verbal_identity       | Specific guidelines for the tone, style, and structure of blog posts. |
+| `verbal_identity.newsletter_tone`          | verbal_identity       | Guidelines for maintaining the brand's tone and style in newsletters and email campaigns. |
+| `verbal_identity.faq_guidelines`           | verbal_identity       | Instructions on how to maintain brand tone and vocabulary in frequently asked questions or support documents. |
+| `verbal_identity.video_script_guidelines`  | verbal_identity       | Rules for maintaining brand voice and messaging in video scripts, voiceovers, or subtitles. |
+| `verbal_identity.podcast_transcription_tone` | verbal_identity     | Guidelines for how the brand's tone should be reflected in podcast transcriptions or summaries. |
+| `verbal_identity.testimonial_format`       | verbal_identity       | Standardised phrasing and tone for presenting customer testimonials and case studies. |
+| `verbal_identity.quotes_and_taglines`      | verbal_identity       | Approved quotes, taglines, and short-form messaging that reflect the brand’s identity. |
+| `verbal_identity.internal_communications_tone` | verbal_identity   | Guidelines for how the brand's tone should be reflected in internal communications such as emails, memos, and employee newsletters. |
+| `verbal_identity.external_communications_tone` | verbal_identity   | Rules for maintaining brand tone in external communications like PR statements and investor relations. |
 
 ### **4. Application**
 
 The **Application** category outlines how brand elements are used across various channels, such as **social media, marketing materials, digital platforms**, and **internal communications**. This ensures that your brand is consistently represented in every context.
 
-| **Label**                         | **Parent Key**        | **Description**                                                    |
-|------------------------------------|-----------------------|--------------------------------------------------------------------|
-| `application.marketing_materials`  | application           | Rules for using brand elements in brochures, posters, and advertisements. |
-| `application.digital_platforms`    | application           | Guidelines for applying brand identity on websites, apps, and email signatures. |
-| `application.internal_communications` | application        | How to apply brand elements in internal emails, presentations, and memos. |
-| `application.generative_ai`        | application           | Guidelines for applying brand identity when using generative AI. |
-| `application.events_and_sponsorships`| application         | Guidelines for representing the brand at events, trade shows, and sponsorships. |
-| `application.product_packaging`    | application           | Rules for applying brand elements on packaging, labels, and unboxing experiences. |
-| `application.print_media`          | application           | Guidelines for applying brand elements in magazines, newspapers, and direct mail. |
-| `application.video_content`        | application           | Rules for maintaining brand consistency in branded videos, webinars, and tutorials. |
-| `application.physical_spaces`      | application           | Guidelines for representing the brand in retail environments and physical spaces. |
-| `application.advertising_campaigns`| application           | Standards for using brand elements in digital ads, billboards, and commercials. |
-| `application.employee_branding`    | application           | Rules for branded apparel, office stationery, and workplace decor. |
-| `application.customer_support`     | application           | Guidelines for representing the brand in customer service interactions and chatbots. |
-| `application.branded_merchandise`  | application           | Instructions for branded clothing, accessories, and gifts. |
-| `application.podcasting_and_audio` | application           | Guidelines for applying audio branding in podcasts and voiceovers. |
-| `application.recruitment_and_employer_branding` | application | Standards for employer branding in job postings, videos, and onboarding. |
-| `application.press_releases`       | application           | Guidelines for applying brand elements in press releases and media kits. |
-| `application.investor_communications`| application         | Rules for brand representation in investor presentations and reports. |
-| `application.training_materials`   | application           | Guidelines for applying brand identity in training and e-learning content. |
-| `application.website_and_blog`     | application           | Rules for applying brand elements in website copy, blogs, and landing pages. |
+
+| **Field**                     | **Type**   | **Description**                                                    |
+|-------------------------------|------------|--------------------------------------------------------------------|
+| `social_media`                | Object     | Guidelines for applying brand elements on various social media platforms like LinkedIn, Twitter, Instagram, Facebook, and TikTok. |
+| `marketing_materials`         | Object     | Rules for using brand elements in brochures, posters, flyers, and advertisements. |
+| `digital_platforms`           | Object     | Guidelines for applying brand identity on websites, mobile apps, email templates, and other digital interfaces. |
+| `internal_communications`     | Object     | How to apply brand elements in internal communications such as employee emails, newsletters, presentations, and memos. |
+| `presentations_and_slides`    | Object     | Guidelines for using brand elements in PowerPoint, Google Slides, or other presentation software. |
+| `packaging_and_labels`        | Object     | Rules for applying brand elements to product packaging, labels, and unboxing experiences. |
+| `events_and_sponsorships`     | Object     | Guidelines for representing the brand at events, conferences, trade shows, and sponsorships, including booth design, banners, and promotional materials. |
+| `merchandise_and_swag`        | Object     | Instructions for applying brand elements on branded merchandise, clothing, accessories, and giveaway items. |
+| `advertising_campaigns`       | Object     | Guidelines for incorporating brand elements in digital ads, print ads, billboards, and radio/TV commercials. |
+| `recruitment_materials`       | Object     | Standards for applying the brand identity in job postings, recruitment videos, onboarding kits, and career pages. |
+| `training_and_e-learning`     | Object     | Guidelines for using brand elements in training materials, e-learning modules, and educational resources. |
+| `press_releases_and_pr`       | Object     | Rules for incorporating brand identity in press releases, media kits, public statements, and interviews. |
+| `investor_relations`          | Object     | Guidelines for applying brand elements in investor presentations, annual reports, and shareholder communications. |
+| `videos_and_webinars`         | Object     | Specifications for using brand elements in video content, webinars, tutorials, and other multimedia formats. |
+| `podcasts_and_audio_content`  | Object     | Guidelines for maintaining brand identity in podcast episodes, intros/outros, and other audio content. |
+| `physical_spaces`             | Object     | Standards for representing the brand in physical environments like offices, retail stores, pop-up shops, and branded environments. |
+| `packaging_designs`           | Object     | Detailed instructions for using brand elements in product packaging, including boxes, bags, wrapping, and inserts. |
+| `customer_support_materials`  | Object     | Guidelines for applying brand identity in customer support scripts, FAQs, help desk articles, and live chat interactions. |
+| `web_banners_and_ads`         | Object     | Rules for incorporating brand elements in web banners, display ads, and retargeting ads across different platforms. |
+| `branded_documents`           | Object     | Guidelines for creating branded documents such as letterheads, invoices, reports, contracts, and forms. |
+| `employee_handbooks_and_guides` | Object   | Standards for applying brand elements in employee handbooks, training manuals, and company guides. |
+| `digital_signage`             | Object     | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
+| `generative_ai`               | Object     | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes for content creation. |
+
+---
+
+### **Extended Table for Application**
+
+| **Label**                                  | **Parent Key**        | **Description**                                                    |
+|--------------------------------------------|-----------------------|--------------------------------------------------------------------|
+| `application.social_media`                 | application           | Guidelines for applying brand elements on platforms like LinkedIn, Twitter, Instagram, Facebook, and TikTok. |
+| `application.marketing_materials`          | application           | Rules for using brand elements in brochures, posters, flyers, and advertisements. |
+| `application.digital_platforms`            | application           | Guidelines for applying brand identity on websites, mobile apps, email templates, and other digital interfaces. |
+| `application.internal_communications`      | application           | How to apply brand elements in internal communications such as employee emails, newsletters, presentations, and memos. |
+| `application.presentations_and_slides`     | application           | Guidelines for using brand elements in PowerPoint, Google Slides, or other presentation software. |
+| `application.packaging_and_labels`         | application           | Rules for applying brand elements to product packaging, labels, and unboxing experiences. |
+| `application.events_and_sponsorships`      | application           | Guidelines for representing the brand at events, conferences, trade shows, and sponsorships. |
+| `application.merchandise_and_swag`         | application           | Instructions for applying brand elements on branded merchandise, clothing, accessories, and giveaway items. |
+| `application.advertising_campaigns`        | application           | Guidelines for incorporating brand elements in digital ads, print ads, billboards, and radio/TV commercials. |
+| `application.recruitment_materials`        | application           | Standards for applying the brand identity in job postings, recruitment videos, onboarding kits, and career pages. |
+| `application.training_and_e-learning`      | application           | Guidelines for using brand elements in training materials, e-learning modules, and educational resources. |
+| `application.press_releases_and_pr`        | application           | Rules for incorporating brand identity in press releases, media kits, public statements, and interviews. |
+| `application.investor_relations`           | application           | Guidelines for applying brand elements in investor presentations, annual reports, and shareholder communications. |
+| `application.videos_and_webinars`          | application           | Specifications for using brand elements in video content, webinars, tutorials, and other multimedia formats. |
+| `application.podcasts_and_audio_content`   | application           | Guidelines for maintaining brand identity in podcast episodes, intros/outros, and other audio content. |
+| `application.physical_spaces`              | application           | Standards for representing the brand in physical environments like offices, retail stores, pop-up shops, and branded environments. |
+| `application.packaging_designs`            | application           | Detailed instructions for using brand elements in product packaging, including boxes, bags, wrapping, and inserts. |
+| `application.customer_support_materials`   | application           | Guidelines for applying brand identity in customer support scripts, FAQs, help desk articles, and live chat interactions. |
+| `application.web_banners_and_ads`          | application           | Rules for incorporating brand elements in web banners, display ads, and retargeting ads across different platforms. |
+| `application.branded_documents`            | application           | Guidelines for creating branded documents such as letterheads, invoices, reports, contracts, and forms. |
+| `application.employee_handbooks_and_guides` | application          | Standards for applying brand elements in employee handbooks, training manuals, and company guides. |
+| `application.digital_signage`              | application           | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
+| `application.generative_ai`                | application           | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes. |
 
 
 ## **Extending the BrandoLang Taxonomy**
