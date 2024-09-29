@@ -19,17 +19,7 @@ BrandoLang Data Uses are **hierarchical**, meaning you can define them broadly o
 
 The BrandoLang Data Uses are divided into five key categories that cover the full range of how brand elements might be applied:
 
-### **1. Research Use**
-Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
-
-| **Label**                        | **Parent Key**     | **Description**                                        |
-|----------------------------------|--------------------|--------------------------------------------------------|
-| `research.customers`             | research           | How insights about customers should be applied in strategy and messaging.|
-| `research.competitors`           | research           | How competitor analysis is used to inform brand positioning.          |
-| `research.company`               | research           | How company strengths and weaknesses are leveraged to define brand identity. |
-
-
-### **2. Brand Strategy Use**
+### **1. Brand Strategy Use**
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
 
 | **Label**                            | **Parent Key**     | **Description**                                        |
@@ -38,7 +28,7 @@ Defines how elements related to brand strategy are utilised across different cha
 | `brand_strategy.taglines`            | brand_strategy     | Where and how to use brand taglines effectively.       |
 | `brand_strategy.positioning`         | brand_strategy     | How to communicate brand positioning in different channels. |
 
-### **3. Visual Identity Use**
+### **2. Visual Identity Use**
 Covers how visual brand elements, such as logos, colours, and typography, should be used across different media and platforms.
 
 | **Label**                            | **Parent Key**       | **Description**                                            |
@@ -49,7 +39,7 @@ Covers how visual brand elements, such as logos, colours, and typography, should
 | `visual_identity.imagery`            | visual_identity      | Rules for incorporating brand imagery in marketing materials, websites, and social media. |
 | `visual_identity.photography`        | visual_identity      | Guidelines for photography - subjects, colour tones, composition, lighting, and mood.|
 
-### **4. Verbal Identity Use**
+### **3. Verbal Identity Use**
 Details how verbal elements, such as tone of voice, vocabulary, and boilerplate copy, should be applied across different types of content.
 
 | **Label**                             | **Parent Key**         | **Description**                                                    |
@@ -58,7 +48,7 @@ Details how verbal elements, such as tone of voice, vocabulary, and boilerplate 
 | `verbal_identity.boilerplate_copy`    | verbal_identity        | Where to use standardised copy such as "About Us" text, product descriptions, etc.|
 | `verbal_identity.storytelling`        | verbal_identity        | Guidelines for incorporating brand storytelling in narratives and case studies.|
 
-### **5. Application Use**
+### **4. Application Use**
 Describes how brand elements should be applied in various **marketing materials, digital platforms, social media**, and **internal communications**.
 
 | **Label**                                   | **Parent Key**        | **Description**                                                    |
