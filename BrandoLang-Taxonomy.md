@@ -21,7 +21,7 @@ The BrandoLang Taxonomy is organised into five main categories, each covering a 
 The **Brand Strategy** category defines the fundamental elements of your brand’s identity, including its **mission, vision, values**, and **positioning**. This section ensures that everyone understands what the brand stands for and how it differentiates itself in the market.
 
 | **Field**                 | **Type**             | **Description**                                                    |
-|---------------------------|----------------------|--------------------------------------------------------------------|
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `mission`                 | String               | The brand's overarching purpose, defining why it exists and what it aims to achieve. |
 | `vision`                  | String               | The long-term goals and aspirations that the brand strives to accomplish in the future. |
 | `values`                  | Array of Strings     | The core principles and beliefs that guide the brand's actions, decisions, and messaging. |
@@ -47,8 +47,8 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 
 ### **Extended Table for Brand Strategy**
 
-| **Label**                               | **Parent Key**        | **Description**                                                    |
-|-----------------------------------------|-----------------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `brand_strategy.mission`                | brand_strategy        | The brand's overarching purpose, defining why it exists and what it aims to achieve. |
 | `brand_strategy.vision`                 | brand_strategy        | The long-term goals and aspirations that the brand strives to accomplish in the future. |
 | `brand_strategy.values`                 | brand_strategy        | The core principles and beliefs that guide the brand's actions, decisions, and messaging. |
@@ -77,8 +77,8 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 The **Visual Identity** category covers all the elements that define how your brand looks and feels. This includes **logos, colours, typography**, and **imagery styles**, ensuring that your brand is represented visually in a consistent and recognisable way.
 
 
-| **Field**                   | **Type**   | **Description**                                                    |
-|-----------------------------|------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `logo`                      | Object     | Details and rules for using the brand's logos, including primary, secondary, monochrome, and icon versions. |
 | `colours`                   | Object     | The brand's official colour palette, with hex codes, RGB values, CMYK values, and usage guidelines for digital and print applications. |
 | `typography`                | Object     | Specifications for the brand's fonts, including sizes, styles, line heights, and spacing for headings, body text, and captions. |
@@ -105,8 +105,8 @@ The **Visual Identity** category covers all the elements that define how your br
 
 ### **Extended Table for Visual Identity**
 
-| **Label**                                    | **Parent Key**        | **Description**                                                    |
-|----------------------------------------------|-----------------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `visual_identity.logo`                       | visual_identity       | Details and rules for using the brand's logos, including primary, secondary, monochrome, and icon versions. |
 | `visual_identity.colours`                    | visual_identity       | The brand's official colour palette, with hex codes, RGB values, CMYK values, and usage guidelines for digital and print. |
 | `visual_identity.typography`                 | visual_identity       | Specifications for the brand's fonts, sizes, styles, line heights, and spacing for headings, body text, and captions. |
@@ -136,8 +136,8 @@ This addition ensures that **photography** is clearly defined and integrated int
 
 The **Verbal Identity** category captures how your brand communicates through language. This includes the brand’s **tone of voice, key vocabulary, storytelling guidelines**, and **boilerplate copy**, ensuring that your messaging is consistent across all written and spoken content.
 
-| **Field**                     | **Type**   | **Description**                                                    |
-|-------------------------------|------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `tone_of_voice`               | Object     | Defines how the brand's tone should be expressed, including tone descriptors (e.g., friendly, authoritative) and examples. |
 | `key_vocabulary`              | Object     | Preferred and prohibited terms that align with the brand’s messaging, ensuring consistency in language across all content. |
 | `boilerplate_copy`            | Object     | Pre-approved text for specific use cases, such as "About Us" sections, product descriptions, and company overviews. |
@@ -163,8 +163,8 @@ The **Verbal Identity** category captures how your brand communicates through la
 
 ### **Extended Table for Verbal Identity**
 
-| **Label**                                  | **Parent Key**        | **Description**                                                    |
-|--------------------------------------------|-----------------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `verbal_identity.tone_of_voice`            | verbal_identity       | Defines how the brand's tone should be expressed, including descriptors and examples across all communication channels. |
 | `verbal_identity.key_vocabulary`           | verbal_identity       | Preferred and prohibited terms that align with the brand’s messaging, ensuring consistency in language across all content. |
 | `verbal_identity.boilerplate_copy`         | verbal_identity       | Pre-approved text for specific use cases, such as "About Us" sections, product descriptions, and company overviews. |
@@ -192,8 +192,8 @@ The **Verbal Identity** category captures how your brand communicates through la
 The **Application** category outlines how brand elements are used across various channels, such as **social media, marketing materials, digital platforms**, and **internal communications**. This ensures that your brand is consistently represented in every context.
 
 
-| **Field**                     | **Type**   | **Description**                                                    |
-|-------------------------------|------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `social_media`                | Object     | Guidelines for applying brand elements on various social media platforms like LinkedIn, Twitter, Instagram, Facebook, and TikTok. |
 | `marketing_materials`         | Object     | Rules for using brand elements in brochures, posters, flyers, and advertisements. |
 | `digital_platforms`           | Object     | Guidelines for applying brand identity on websites, mobile apps, email templates, and other digital interfaces. |
@@ -220,8 +220,8 @@ The **Application** category outlines how brand elements are used across various
 
 ### **Extended Table for Application**
 
-| **Label**                                  | **Parent Key**        | **Description**                                                    |
-|--------------------------------------------|-----------------------|--------------------------------------------------------------------|
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `application.social_media`                 | application           | Guidelines for applying brand elements on platforms like LinkedIn, Twitter, Instagram, Facebook, and TikTok. |
 | `application.marketing_materials`          | application           | Rules for using brand elements in brochures, posters, flyers, and advertisements. |
 | `application.digital_platforms`            | application           | Guidelines for applying brand identity on websites, mobile apps, email templates, and other digital interfaces. |
