@@ -15,7 +15,7 @@ The Data Uses category is essential for understanding how brand elements should 
 
 BrandoLang Data Uses are **hierarchical**, meaning you can define them broadly or with more specificity, depending on how detailed your brand applications need to be. For instance, you might specify that your logo should be used differently in **social media posts** compared to **printed brochures**.
 
-### **Core Data Uses Categories**
+### **Core BrandoLang Data Use Categories**
 
 The BrandoLang Data Uses are divided into several key categories that cover the full range of how brand elements might be applied:
 
@@ -23,7 +23,7 @@ The BrandoLang Data Uses are divided into several key categories that cover the 
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
 
 | **Label**                        | **Parent Key**     | **Description**                                        |
-|----------------------------------|--------------------|-------------------------------------------------------|
+|----------------------------------|--------------------|--------------------------------------------------------|
 | `research.customers`             | research           | How insights about customers should be applied in strategy and messaging.|
 | `research.competitors`           | research           | How competitor analysis is used to inform brand positioning.          |
 | `research.company`               | research           | How company strengths and weaknesses are leveraged to define brand identity. |
@@ -33,7 +33,7 @@ Defines how elements related to brand strategy are utilised across different cha
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
 
 | **Label**                        | **Parent Key**     | **Description**                                        |
-|----------------------------------|--------------------|-------------------------------------------------------|
+|----------------------------------|--------------------|--------------------------------------------------------|
 | `strategy.mission_statements`    | strategy           | How the brand’s mission should be communicated in various contexts.|
 | `strategy.taglines`              | strategy           | Where and how to use brand taglines effectively.       |
 | `strategy.positioning`           | strategy           | How to communicate brand positioning in different channels. |
