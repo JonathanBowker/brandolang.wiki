@@ -419,7 +419,7 @@ visual_identity:
 }
 ```
 
-In this example, `visual_identity` is the parent category, and `logo`, `colours`, and `typography` are subcategories. This hierarchical structure makes it easy to manage and navigate brand elements.
+In this example, `visual_identity` is the parent category, and `logo`, `colours`, `typography`, `photography` etc are subcategories. This hierarchical structure makes it easy to manage and navigate brand elements.
 
 ## **Data Types in BrandoLang Taxonomy**
 
