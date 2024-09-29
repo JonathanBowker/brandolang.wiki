@@ -38,7 +38,7 @@ visual_identity:
       hex_code: "#34A853"
 ```
 
-#### **JSON Equivalent for Machines****
+#### **JSON Equivalent for Machines**
 ```json
 {
   "visual_identity": {
@@ -60,7 +60,7 @@ The **key-value pair** is the foundational structure in BrandoLang documents. Ea
 
 For example, to describe a **typography element** used for headings:
 
-### **YAML Example**
+### **YAML Example for Humans**
 ```yaml
 visual_identity:
   typography:
@@ -70,7 +70,7 @@ visual_identity:
       line_height: "1.5"
 ```
 
-### **JSON Equivalent**
+### **JSON Equivalent for Machines**
 ```json
 {
   "visual_identity": {
@@ -91,7 +91,7 @@ visual_identity:
 
 BrandoLang allows you to define multiple values using lists. This is helpful when a brand element applies to more than one category or attribute.
 
-#### **YAML Example for Humans****
+#### **YAML Example for Humans**
 ```yaml
 visual_identity:
   colours:
@@ -102,7 +102,7 @@ visual_identity:
         hex_code: "#8D6E63"
 ```
 
-#### **JSON Equivalent for Machines****
+#### **JSON Equivalent for Machines**
 ```json
 {
   "visual_identity": {
@@ -141,7 +141,7 @@ The BrandoLang syntax is designed to be **clear and logical**, but it’s essent
 
 ### **Example of a Complete BrandoLang Configuration**
 
-#### **YAML Example**
+#### **YAML Example for Humans**
 ```yaml
 organisation:
   brand_strategy:
@@ -170,7 +170,7 @@ organisation:
       about_us: "We believe in creating a sustainable future."
 ```
 
-#### **JSON Equivalent**
+#### **JSON Equivalent for Machines**
 ```json
 {
   "organisation": {
