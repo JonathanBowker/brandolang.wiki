@@ -258,6 +258,7 @@ For example, if your brand introduces a new product line, you can extend the tax
 The BrandoLang Taxonomy is designed to be **hierarchical**, meaning that each category and field can be further divided into more specific elements. This structure allows for a clear and detailed representation of brand guidelines.
 
 ### **Hierarchy Example: Visual Identity**
+#### **YAML Example: Visual Identity**
 
 ```yaml
 visual_identity:
@@ -265,15 +266,157 @@ visual_identity:
     primary_logo:
       file_url: "https://s3.amazonaws.com/brand-assets/logo-primary.png"
       clear_space: "Maintain a minimum of 10px clear space around the logo."
+      color_variants: 
+        - "Full Colour"
+        - "Black and White"
+      size_restrictions: "Minimum width of 100px for digital use."
   colours:
     primary:
-      name: "Eco Green"
-      hex_code: "#34A853"
-      rgb: "52, 168, 83"
+      - name: "Eco Green"
+        hex_code: "#34A853"
+        rgb: "52, 168, 83"
+        cmyk: "79, 0, 95, 0"
+        usage: "Primary colour for all branding materials."
+      - name: "Earth Brown"
+        hex_code: "#8D6E63"
+        rgb: "141, 110, 99"
+        cmyk: "0, 22, 30, 45"
+        usage: "Secondary colour for accents."
+    secondary:
+      - name: "Sky Blue"
+        hex_code: "#87CEEB"
+        rgb: "135, 206, 235"
+        usage: "Use for highlights and backgrounds."
   typography:
     headings:
       font: "Roboto Bold"
       size: "24px"
+      line_height: "1.5"
+      usage: "Use for all major headings in marketing materials."
+    body_text:
+      font: "Open Sans Regular"
+      size: "16px"
+      line_height: "1.6"
+      usage: "Use for paragraphs and detailed information."
+  photography:
+    style: "Natural, candid, and authentic."
+    composition: "Follow the rule of thirds with minimal distractions."
+    lighting: "Soft, natural light is preferred."
+    color_tone: "Warm and inviting, consistent with the brand's primary colours."
+    image_filters: "Apply a slight vignette and warm filter to all images."
+  iconography:
+    style: "Simple, line-based icons with rounded corners."
+    colours: 
+      - "Eco Green"
+      - "Earth Brown"
+    size: "Icons should be used at 24px, 48px, and 96px."
+  illustrations:
+    style: "Hand-drawn, whimsical, and colourful."
+    line_weight: "Consistent with a 2px stroke."
+    usage: "Use in infographics and social media posts."
+  infographics:
+    colour_scheme: "Use primary and secondary colours."
+    font: "Roboto Bold for titles, Open Sans Regular for body text."
+  animations_and_motion:
+    speed: "Smooth and moderate speed, between 2-3 seconds."
+    transitions: "Fade-in and slide-left transitions."
+  video_style:
+    resolution: "1080p"
+    frame_rate: "24fps"
+    overlay_style: "Include the logo watermark in the bottom-right corner."
+```
+
+#### **JSON Example: Visual Identity**
+
+```json
+{
+  "visual_identity": {
+    "logo": {
+      "primary_logo": {
+        "file_url": "https://s3.amazonaws.com/brand-assets/logo-primary.png",
+        "clear_space": "Maintain a minimum of 10px clear space around the logo.",
+        "color_variants": [
+          "Full Colour",
+          "Black and White"
+        ],
+        "size_restrictions": "Minimum width of 100px for digital use."
+      }
+    },
+    "colours": {
+      "primary": [
+        {
+          "name": "Eco Green",
+          "hex_code": "#34A853",
+          "rgb": "52, 168, 83",
+          "cmyk": "79, 0, 95, 0",
+          "usage": "Primary colour for all branding materials."
+        },
+        {
+          "name": "Earth Brown",
+          "hex_code": "#8D6E63",
+          "rgb": "141, 110, 99",
+          "cmyk": "0, 22, 30, 45",
+          "usage": "Secondary colour for accents."
+        }
+      ],
+      "secondary": [
+        {
+          "name": "Sky Blue",
+          "hex_code": "#87CEEB",
+          "rgb": "135, 206, 235",
+          "usage": "Use for highlights and backgrounds."
+        }
+      ]
+    },
+    "typography": {
+      "headings": {
+        "font": "Roboto Bold",
+        "size": "24px",
+        "line_height": "1.5",
+        "usage": "Use for all major headings in marketing materials."
+      },
+      "body_text": {
+        "font": "Open Sans Regular",
+        "size": "16px",
+        "line_height": "1.6",
+        "usage": "Use for paragraphs and detailed information."
+      }
+    },
+    "photography": {
+      "style": "Natural, candid, and authentic.",
+      "composition": "Follow the rule of thirds with minimal distractions.",
+      "lighting": "Soft, natural light is preferred.",
+      "color_tone": "Warm and inviting, consistent with the brand's primary colours.",
+      "image_filters": "Apply a slight vignette and warm filter to all images."
+    },
+    "iconography": {
+      "style": "Simple, line-based icons with rounded corners.",
+      "colours": [
+        "Eco Green",
+        "Earth Brown"
+      ],
+      "size": "Icons should be used at 24px, 48px, and 96px."
+    },
+    "illustrations": {
+      "style": "Hand-drawn, whimsical, and colourful.",
+      "line_weight": "Consistent with a 2px stroke.",
+      "usage": "Use in infographics and social media posts."
+    },
+    "infographics": {
+      "colour_scheme": "Use primary and secondary colours.",
+      "font": "Roboto Bold for titles, Open Sans Regular for body text."
+    },
+    "animations_and_motion": {
+      "speed": "Smooth and moderate speed, between 2-3 seconds.",
+      "transitions": "Fade-in and slide-left transitions."
+    },
+    "video_style": {
+      "resolution": "1080p",
+      "frame_rate": "24fps",
+      "overlay_style": "Include the logo watermark in the bottom-right corner."
+    }
+  }
+}
 ```
 
 In this example, `visual_identity` is the parent category, and `logo`, `colours`, and `typography` are subcategories. This hierarchical structure makes it easy to manage and navigate brand elements.
@@ -293,50 +436,203 @@ The BrandoLang Taxonomy supports several data types to ensure flexibility and cl
 - **Keep It Consistent**: Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines.
 - **Review and Update Regularly**: As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant.
 
-## **Example of a Complete BrandoLang Taxonomy**
+### **Example of a Complete BrandoLang Taxonomy**
+
+#### **YAML Example: Best Practices and Complete BrandoLang Taxonomy**
 
 ```yaml
-organisation:
-  brand_strategy:
-    mission: "To empower individuals to lead a sustainable lifestyle."
-    vision: "To be the global leader in eco-friendly products."
-    values:
-      - "Sustainability"
-      - "Innovation"
-    positioning:
-      statement: "We offer high-quality, eco-friendly solutions for a sustainable lifestyle."
-  visual_identity:
-    logo:
-      primary_logo:
-        file_url: "https://s3.amazonaws.com/brand-assets/logo-primary.png"
-        clear_space: "Maintain 10px clear space around the logo."
-    colours:
-      primary:
-        name: "Eco Green"
-        hex_code: "#34A853"
-        rgb: "52, 168, 83"
-    typography:
-      headings:
-        font: "Roboto Bold"
-        size: "24px"
-  verbal_identity:
-    tone_of_voice:
-      attributes: ["Friendly", "Knowledgeable"]
-    key_vocabulary:
-      preferred_terms: ["Eco-friendly", "Sustainable"]
-  application_guidelines:
-    social_media:
-      linkedin:
-        tone: "Professional and engaging"
-        image_guidelines:
-          aspect_ratio: "1200x627"
-  ai_generator:
-    prompt_templates:
-      instagram_post:
-        tone: "Inspirational and friendly"
+brandoLang_taxonomy:
+  best_practices:
+    - Start_Broad_Then_Go_Deep: "Begin with the main categories (e.g., Strategy, Visual Identity) and then add more detail as needed."
+    - Keep_It_Consistent: "Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines."
+    - Review_and_Update_Regularly: "As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant."
+
+  taxonomy_example:
+    strategy:
+      mission: "To provide eco-friendly products that inspire sustainable living."
+      vision: "To lead the market in sustainable solutions and become a global eco-conscious brand."
+      values:
+        - "Sustainability"
+        - "Innovation"
+        - "Community"
+      positioning:
+        3cs:
+          company_analysis: "We offer high-quality, sustainable products made from ethically sourced materials."
+          competitor_analysis: "Our competitors focus on affordability, but they often compromise on sustainability."
+          customer_insights: "Our customers value eco-friendly, durable, and stylish products."
+
+    visual_identity:
+      logo:
+        primary_logo:
+          file_url: "https://s3.amazonaws.com/brand-assets/logo-primary.png"
+          clear_space: "Maintain a minimum of 10px clear space around the logo."
+      colours:
+        primary:
+          - name: "Eco Green"
+            hex_code: "#34A853"
+            usage: "Primary colour for all branding materials."
+        secondary:
+          - name: "Sky Blue"
+            hex_code: "#87CEEB"
+            usage: "Use for highlights and backgrounds."
+      typography:
+        headings:
+          font: "Roboto Bold"
+          size: "24px"
+        body_text:
+          font: "Open Sans Regular"
+          size: "16px"
+      photography:
+        style: "Natural, candid, and authentic."
+        lighting: "Soft, natural light is preferred."
+
+    verbal_identity:
+      tone_of_voice:
+        descriptors:
+          - "Friendly"
+          - "Knowledgeable"
+          - "Empathetic"
+      key_vocabulary:
+        preferred_terms:
+          - "Eco-friendly"
+          - "Sustainable"
+        prohibited_terms:
+          - "Cheap"
+          - "Disposable"
+      boilerplate_copy:
+        about_us: "We believe in creating sustainable solutions for a better tomorrow."
+
+    application:
+      social_media:
+        linkedin:
+          logo_usage: "Always place the logo in the bottom-right corner with a clear space of 10px."
+          tone_of_voice: "Professional and friendly"
+      marketing_materials:
+        brochures:
+          colour_scheme: "Use primary and secondary colours."
+          font: "Roboto for headings, Open Sans for body text."
+      generative_ai:
+        prompt_templates: "Incorporate the brand's tone and style when generating content."
+        quality_assurance: "Ensure content reflects the brand’s tone of voice and visual identity."
 ```
 
-## **Final Thoughts**
+#### **JSON Example: Best Practices and Complete BrandoLang Taxonomy**
+
+```json
+{
+  "brandoLang_taxonomy": {
+    "best_practices": [
+      {
+        "Start_Broad_Then_Go_Deep": "Begin with the main categories (e.g., Strategy, Visual Identity) and then add more detail as needed."
+      },
+      {
+        "Keep_It_Consistent": "Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines."
+      },
+      {
+        "Review_and_Update_Regularly": "As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant."
+      }
+    ],
+    "taxonomy_example": {
+      "strategy": {
+        "mission": "To provide eco-friendly products that inspire sustainable living.",
+        "vision": "To lead the market in sustainable solutions and become a global eco-conscious brand.",
+        "values": [
+          "Sustainability",
+          "Innovation",
+          "Community"
+        ],
+        "positioning": {
+          "3cs": {
+            "company_analysis": "We offer high-quality, sustainable products made from ethically sourced materials.",
+            "competitor_analysis": "Our competitors focus on affordability, but they often compromise on sustainability.",
+            "customer_insights": "Our customers value eco-friendly, durable, and stylish products."
+          }
+        }
+      },
+      "visual_identity": {
+        "logo": {
+          "primary_logo": {
+            "file_url": "https://s3.amazonaws.com/brand-assets/logo-primary.png",
+            "clear_space": "Maintain a minimum of 10px clear space around the logo."
+          }
+        },
+        "colours": {
+          "primary": [
+            {
+              "name": "Eco Green",
+              "hex_code": "#34A853",
+              "usage": "Primary colour for all branding materials."
+            }
+          ],
+          "secondary": [
+            {
+              "name": "Sky Blue",
+              "hex_code": "#87CEEB",
+              "usage": "Use for highlights and backgrounds."
+            }
+          ]
+        },
+        "typography": {
+          "headings": {
+            "font": "Roboto Bold",
+            "size": "24px"
+          },
+          "body_text": {
+            "font": "Open Sans Regular",
+            "size": "16px"
+          }
+        },
+        "photography": {
+          "style": "Natural, candid, and authentic.",
+          "lighting": "Soft, natural light is preferred."
+        }
+      },
+      "verbal_identity": {
+        "tone_of_voice": {
+          "descriptors": [
+            "Friendly",
+            "Knowledgeable",
+            "Empathetic"
+          ]
+        },
+        "key_vocabulary": {
+          "preferred_terms": [
+            "Eco-friendly",
+            "Sustainable"
+          ],
+          "prohibited_terms": [
+            "Cheap",
+            "Disposable"
+          ]
+        },
+        "boilerplate_copy": {
+          "about_us": "We believe in creating sustainable solutions for a better tomorrow."
+        }
+      },
+      "application": {
+        "social_media": {
+          "linkedin": {
+            "logo_usage": "Always place the logo in the bottom-right corner with a clear space of 10px.",
+            "tone_of_voice": "Professional and friendly"
+          }
+        },
+        "marketing_materials": {
+          "brochures": {
+            "colour_scheme": "Use primary and secondary colours.",
+            "font": "Roboto for headings, Open Sans for body text."
+          }
+        },
+        "generative_ai": {
+          "prompt_templates": "Incorporate the brand's tone and style when generating content.",
+          "quality_assurance": "Ensure content reflects the brand’s tone of voice and visual identity."
+        }
+      }
+    }
+  }
+}
+```
+
+## **Footnote**
 
 The BrandoLang Taxonomy provides a robust, flexible, and structured approach to managing brand guidelines. It enables organisations to define and maintain a consistent brand identity across all touchpoints, whether in human-generated content, design elements, or AI-driven outputs.
 
