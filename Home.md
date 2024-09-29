@@ -46,12 +46,30 @@ The Brand Strategy component defines the brand's **mission, vision, values, posi
 - **Key Messages**: The main points or messages that the brand wants to communicate consistently.
 
 ### 2. **Visual Identity**
-Visual Identity covers all aspects of how the brand looks across different platforms, including **logos, colour palettes, typography**, and **imagery styles**. This ensures visual consistency and recognisability across all touchpoints.
+Visual Identity covers all aspects of how the brand looks across different platforms, including **logos, colour palettes, typography**, **imagery styles** and more. This ensures visual consistency and recognisability across all touchpoints.
 
-- **Logos**: Guidelines for using primary, secondary, and monochrome logos.
-- **Colours**: Approved colour palettes with hex codes, RGB values, and usage contexts.
-- **Typography**: Fonts, sizes, line heights, and usage rules.
-- **Imagery**: Photography styles, graphic elements, and patterns.
+- **Logos**: Detailed guidelines for using various logo versions, including primary, secondary, monochrome, icon-only, and responsive logos. This includes instructions on proper sizing, clear space, placement, and usage across different platforms and materials.
+- **Colours**: Approved colour palettes with hex codes, RGB values, CMYK values, and Pantone references. This section includes specific usage contexts for both digital and print applications to ensure brand consistency across all media.
+- **Typography**: Comprehensive specifications for the brand's fonts, including typefaces, font weights, sizes, line heights, letter spacing, and usage rules. It covers different applications for headings, subheadings, body text, and captions across various mediums.
+- **Imagery**: Guidelines covering photography styles, illustrations, graphic elements, patterns, textures, and iconography to ensure all visual content aligns with the brand’s aesthetic, tone, and identity.
+- **Photography**: Comprehensive guidelines on how photography should represent the brand, including style, composition, lighting, subject matter, colour grading, and post-processing techniques. This ensures that all photographs maintain a consistent look and feel.
+- **Iconography**: Rules and specifications for using icons, including styles, sizes, colours, and contexts of use. This ensures that icons are consistently applied across different materials and digital platforms.
+- **Patterns and Textures**: Approved patterns, textures, and background elements, with details on how to apply them across various brand materials to enhance the brand's visual identity.
+- **Animations and Motion**: Guidelines for using animations and motion graphics, including preferred styles, transition effects, animation speed, and how these elements should be used to enhance the brand's digital presence.
+- **Illustrations**: Details about the brand's illustration style, including line weights, colour palettes, shading, and subject matter. This ensures illustrations are consistent with the brand's identity and tone.
+- **Infographics**: Rules for creating infographics, including colour schemes, typography, icon usage, and data representation styles to maintain clarity and brand consistency.
+- **Layout and Grids**: Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials, whether print or digital.
+- **Buttons and CTAs (Call-to-Action)**: Specifications for button styles, sizes, colours, hover effects, and interaction states, ensuring that all CTAs are consistent across digital platforms.
+- **Charts and Graphs**: Instructions for maintaining consistency in data visualisations, including colour schemes, fonts, line styles, and how data should be represented.
+- **Backgrounds**: Approved background styles, including colours, gradients, patterns, and textures, to ensure they complement the brand’s overall visual identity.
+- **Video Style**: Guidelines for video content, covering video resolution, frame rates, overlays, transitions, and overall branding in videos to ensure consistency in motion content.
+- **Borders and Lines**: Rules for using borders, lines, and dividers, including thickness, colour, and style, to maintain a consistent visual style.
+- **Shadow and Lighting**: Guidelines for applying shadows and lighting effects in photography, illustrations, or 3D elements to ensure a consistent look and feel.
+- **Image Filters**: Specifications for using filters and overlays on imagery, ensuring that the visual tone remains consistent across all brand images.
+- **Watermarks**: Instructions on how and where to apply watermarks to protect brand assets while ensuring they don't overpower the imagery.
+- **3D Elements**: Guidelines for incorporating 3D elements, including style, colours, lighting, and how they interact with other visual elements to ensure brand alignment.
+- **Brand Environment Designs**: Standards for how the brand identity should be represented in physical spaces like office designs, event booths, retail stores, and packaging, ensuring a cohesive brand experience.
+- **Icon Sets**: Details about specific icon sets used by the brand, including styles, sizes, usage contexts, and how they should be applied across different materials.
 
 ### 3. **Verbal Identity**
 Verbal Identity defines the brand's **tone of voice**, **key vocabulary**, and **copywriting guidelines**. This ensures that every piece of written content aligns with the brand's personality and communicates the intended message consistently.
