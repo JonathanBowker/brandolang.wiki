@@ -1,4 +1,4 @@
-# **BrandoLang Configuration Syntax**
+# **BrandoLang Syntax**
 
 This page provides a detailed description of the **BrandoLang Syntax**, helping you understand how to read or author brand guidelines effectively. The **Brando Language (BrandoLang)** is designed to be simple and straightforward, allowing brand managers, designers, copywriters, and developers to work seamlessly with brand guidelines. 
 
