@@ -67,10 +67,10 @@ BrandoLang is designed to be both **human-readable** and **machine-readable**, a
 Brand managers, designers, and copywriters can use BrandoLang to define every aspect of the brand, from the tone of voice to logo usage rules. These definitions are stored in a structured format - **JSON** and/or **YAML**, making it easy to share, implement and understand across your organisation.
 
 ### 2. **Generate Index and Concept Documents**
-BrandoLang is composed of an **index document** that references a library of **reference documents** covering each aspect of the brand. This structure ensures that all guidelines are organised, accessible, and easy to update and validate.
+BrandoLang is structured around an **index document** that acts as a master reference, linking to a series of reference documents that cover each aspect of the brand in detail. This approach ensures that all brand guidelines are systematically organised, easily accessible, and straightforward to update and validate, maintaining consistency and accuracy across the brand's identity.
 
 ### 3. **Integrate with AI Systems and Design Tools**
-BrandoLang can be integrated with **generative AI systems**, **design software**, **content management systems**, **file storage systems**, and **collaboration systems**  to ensure that all content adheres to your brand guidelines automatically. For example, when an AI generates a social media post, it will reference BrandoLang to ensure the tone, imagery, and messaging align with the brand.
+BrandoLang can be integrated with **design workflow and collaboration systems**, **content management systems**, and **generative AI systems**, to ensure that all content automatically adheres to brand guidelines. For example, when an AI generates a social media post, it will reference BrandoLang to ensure the tone, imagery, and messaging align with the brand.
 
 ## **Taxonomy Structure**
 
@@ -110,4 +110,3 @@ BrandoLang allows for **versioning**, meaning you can track changes to your bran
 - Check out our sample BrandoLang files, templates, and tools.
 
 By using BrandoLang, you can ensure that your brand's identity is **consistent, cohesive, and adaptable** across every touchpoint, whether it's human-created or AI-generated content.
-
