@@ -45,7 +45,7 @@ The **Brand Strategy** category defines the fundamental elements of your brandâ€
 | `functional_benefits`     | Array of Strings     | The practical and tangible benefits that the brand offers to its customers. |
 | `key_messages`            | Array of Strings     | The main points or messages that the brand wants to communicate consistently across all platforms. |
 
-### **Extended Table for Brand Strategy**
+### **1A. Extended Table for Brand Strategy**
 
 | **Field**                 | **Type**             | **Description**                                                    |
 |:--------------------------|:--------------------|:--------------------------------------------------------------------|
@@ -103,7 +103,7 @@ The **Visual Identity** category covers all the elements that define how your br
 | `icon_sets`                 | Object     | Details about specific icon sets used by the brand, including styles, sizes, and usage contexts. |
 
 
-### **Extended Table for Visual Identity**
+### **2A. Extended Table for Visual Identity**
 
 | **Field**                 | **Type**             | **Description**                                                    |
 |:--------------------------|:--------------------|:--------------------------------------------------------------------|
@@ -161,7 +161,7 @@ The **Verbal Identity** category captures how your brand communicates through la
 | `external_communications_tone` | Object    | Rules for maintaining brand tone in external communications such as PR statements, investor relations, and partnerships. |
 
 
-### **Extended Table for Verbal Identity**
+### **3A. Extended Table for Verbal Identity**
 
 | **Field**                 | **Type**             | **Description**                                                    |
 |:--------------------------|:--------------------|:--------------------------------------------------------------------|
@@ -218,7 +218,7 @@ The **Application** category outlines how brand elements are used across various
 | `digital_signage`             | Object     | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
 | `generative_ai`               | Object     | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes for content creation. |
 
-### **Extended Table for Application**
+### **4A. Extended Table for Application**
 
 | **Field**                 | **Type**             | **Description**                                                    |
 |:--------------------------|:--------------------|:--------------------------------------------------------------------|
