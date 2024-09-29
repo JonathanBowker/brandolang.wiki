@@ -131,7 +131,6 @@ Describes how brand elements should be applied in various **marketing materials,
 | `application.employee_handbooks_and_guides` | application          | Standards for applying brand elements in employee handbooks, training manuals, and company guides. |
 | `application.digital_signage`              | application           | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
 | `application.generative_ai`                | application           | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes. |
----
 
 ## **Hierarchy and Inheritance in Data Uses**
 
