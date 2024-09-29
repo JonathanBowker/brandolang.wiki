@@ -105,7 +105,7 @@ BrandoLang allows for **versioning**, meaning you can track changes to your bran
 
 ## **Learn More and Contribute**
 
-- Explore the full **BrandoLang Documentation** to learn more about the schema, taxonomy, and how to implement it.
+- Explore the full **BrandoLang Documentation** to learn more about the syntax, taxonomy, and how to use BrandoLang.
 - Check out our sample BrandoLang files, templates, and tools.
 
 By using BrandoLang, you can ensure that your brand's identity is **consistent, cohesive, and adaptable** across every touchpoint, whether it's human-created or AI-generated content.
