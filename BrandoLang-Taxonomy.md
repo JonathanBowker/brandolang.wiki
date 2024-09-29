@@ -12,7 +12,7 @@ The BrandoLang Taxonomy serves as a **universal language** for defining brand gu
 - **Scalability**: Adapts to the evolving needs of your brand, allowing you to add new elements or categories as needed.
 - **Integration**: Enables seamless integration with design workflows, content management systems, generative AI chat systems, and collaboration tools.
 
-## The Core Categories of BrandoLang Taxonomy
+# The Core Categories of BrandoLang Taxonomy
 
 The BrandoLang Taxonomy is organised into five main categories, each covering a critical aspect of your brand guidelines:
 
