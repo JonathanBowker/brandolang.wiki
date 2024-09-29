@@ -14,9 +14,9 @@ The BrandoLang syntax relies on a predefined **taxonomy** that captures the esse
 
 You can learn more about the **taxonomy structure** and how to extend it in the [BrandoLang Taxonomy Guide.](Home).
 
-## **Dot Notation and Snake_Case**
+## **Dot Separation and Snake_Case**
 
-BrandoLang uses **dot notation** and **snake_case** for its declarations, ensuring that guidelines are both human-readable and machine-friendly.
+BrandoLang uses **dot separation** and **snake_case** for its declarations, ensuring that guidelines are both human-readable and machine-friendly.
 
 - **Dot Notation**: Used to represent hierarchical structures. For example, defining a brand's tone of voice as `verbal_identity.tone_of_voice` or specifying a colour as `visual_identity.colours.primary`.
 - **Snake_Case**: Used for compound labels, such as `brand_strategy` or `messaging_framework`.
