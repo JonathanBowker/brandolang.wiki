@@ -107,73 +107,73 @@ Details how verbal elements, such as tone of voice, vocabulary, and boilerplate 
 
 Describes how brand elements should be applied across various marketing materials, digital platforms, social media, and internal communications.
 
-| **Label**                               | **Parent Key**        | **Description**                                                    |
-|:----------------------------------------|:----------------------|:-------------------------------------------------------------------|
-| `application.social_media.linkedin`     | application.social_media | Guidelines for applying brand elements on LinkedIn.               |
-| `application.social_media.twitter`      | application.social_media | Guidelines for applying brand elements on Twitter.                |
-| `application.social_media.instagram`    | application.social_media | Guidelines for applying brand elements on Instagram.              |
-| `application.social_media.facebook`     | application.social_media | Guidelines for applying brand elements on Facebook.               |
-| `application.social_media.tiktok`       | application.social_media | Guidelines for applying brand elements on TikTok.                 |
-| `application.marketing_materials.brochures` | application.marketing_materials | Rules for using brand elements in brochures.                      |
-| `application.marketing_materials.posters` | application.marketing_materials | Rules for using brand elements in posters.                        |
-| `application.marketing_materials.flyers`   | application.marketing_materials | Rules for using brand elements in flyers.                         |
-| `application.marketing_materials.advertisements` | application.marketing_materials | Guidelines for advertisements in various formats.               |
-| `application.digital_platforms.websites` | application.digital_platforms | Guidelines for applying brand identity on websites.               |
-| `application.digital_platforms.mobile_apps` | application.digital_platforms | Guidelines for applying brand identity on mobile apps.            |
-| `application.digital_platforms.email_templates` | application.digital_platforms | Guidelines for applying brand identity in email templates.       |
-| `application.digital_platforms.other_interfaces` | application.digital_platforms | Guidelines for applying brand identity in other digital interfaces. |
+| **Label**                               | **Parent Key**                         | **Description**                                                    |
+|:----------------------------------------|:---------------------------------------|:-------------------------------------------------------------------|
+| `application.social_media.linkedin`     | application.social_media               | Guidelines for applying brand elements on LinkedIn.               |
+| `application.social_media.twitter`      | application.social_media               | Guidelines for applying brand elements on Twitter.                |
+| `application.social_media.instagram`    | application.social_media               | Guidelines for applying brand elements on Instagram.              |
+| `application.social_media.facebook`     | application.social_media               | Guidelines for applying brand elements on Facebook.               |
+| `application.social_media.tiktok`       | application.social_media               | Guidelines for applying brand elements on TikTok.                 |
+| `application.marketing_materials.brochures` | application.marketing_materials       | Rules for using brand elements in brochures.                      |
+| `application.marketing_materials.posters` | application.marketing_materials       | Rules for using brand elements in posters.                        |
+| `application.marketing_materials.flyers`   | application.marketing_materials       | Rules for using brand elements in flyers.                         |
+| `application.marketing_materials.advertisements` | application.marketing_materials    | Guidelines for advertisements in various formats.               |
+| `application.digital_platforms.websites` | application.digital_platforms          | Guidelines for applying brand identity on websites.               |
+| `application.digital_platforms.mobile_apps` | application.digital_platforms        | Guidelines for applying brand identity on mobile apps.            |
+| `application.digital_platforms.email_templates` | application.digital_platforms     | Guidelines for applying brand identity in email templates.       |
+| `application.digital_platforms.other_interfaces` | application.digital_platforms    | Guidelines for applying brand identity in other digital interfaces. |
 | `application.internal_communications.employee_emails` | application.internal_communications | How to apply brand elements in employee emails.             |
 | `application.internal_communications.newsletters` | application.internal_communications | Guidelines for internal newsletters.                      |
 | `application.internal_communications.presentations` | application.internal_communications | Guidelines for internal presentations.                   |
-| `application.internal_communications.memos` | application.internal_communications | How to apply brand elements in internal memos.               |
-| `application.presentations_and_slides.powerpoint` | application.presentations | Guidelines for using brand elements in PowerPoint presentations. |
-| `application.presentations_and_slides.google_slides` | application.presentations | Guidelines for using brand elements in Google Slides.        |
-| `application.packaging_and_labels.product_packaging` | application.packaging | Rules for applying brand elements to product packaging.      |
-| `application.packaging_and_labels.labels` | application.packaging | Guidelines for applying brand elements on labels.           |
-| `application.packaging_and_labels.unboxing_experiences` | application.packaging | Guidelines for creating branded unboxing experiences.      |
-| `application.events.conferences`        | application.events_and_sponsorships | Guidelines for representing the brand at conferences.        |
-| `application.events.trade_shows`        | application.events_and_sponsorships | Guidelines for representing the brand at trade shows.        |
-| `application.events.sponsorships`       | application.events_and_sponsorships | Guidelines for representing the brand at sponsored events.   |
-| `application.merchandise.clothing`      | application.merchandise | Instructions for applying brand elements on branded clothing. |
-| `application.merchandise.accessories`   | application.merchandise | Instructions for applying brand elements on accessories.    |
-| `application.advertising.digital_ads`   | application.advertising_campaigns | Guidelines for incorporating brand elements in digital ads. |
-| `application.advertising.print_ads`     | application.advertising_campaigns | Guidelines for incorporating brand elements in print ads.   |
-| `application.advertising.billboards`    | application.advertising_campaigns | Rules for applying brand elements on billboards.            |
-| `application.advertising.radio_tv_commercials` | application.advertising_campaigns | Guidelines for radio/TV commercials.                       |
-| `application.recruitment_materials.job_postings` | application.recruitment_materials | Guidelines for applying brand elements in job postings.   |
-| `application.recruitment_materials.videos` | application.recruitment_materials | Guidelines for applying brand elements in recruitment videos. |
+| `application.internal_communications.memos` | application.internal_communications   | How to apply brand elements in internal memos.               |
+| `application.presentations_and_slides.powerpoint` | application.presentations_and_slides | Guidelines for using brand elements in PowerPoint presentations. |
+| `application.presentations_and_slides.google_slides` | application.presentations_and_slides | Guidelines for using brand elements in Google Slides.        |
+| `application.packaging_and_labels.product_packaging` | application.packaging_and_labels | Rules for applying brand elements to product packaging.      |
+| `application.packaging_and_labels.labels` | application.packaging_and_labels      | Guidelines for applying brand elements on labels.           |
+| `application.packaging_and_labels.unboxing_experiences` | application.packaging_and_labels | Guidelines for creating branded unboxing experiences.      |
+| `application.events_and_sponsorships.conferences` | application.events_and_sponsorships  | Guidelines for representing the brand at conferences.        |
+| `application.events_and_sponsorships.trade_shows` | application.events_and_sponsorships | Guidelines for representing the brand at trade shows.        |
+| `application.events_and_sponsorships.sponsorships` | application.events_and_sponsorships | Guidelines for representing the brand at sponsored events.   |
+| `application.merchandise_and_swag.clothing` | application.merchandise_and_swag     | Instructions for applying brand elements on branded clothing. |
+| `application.merchandise_and_swag.accessories` | application.merchandise_and_swag    | Instructions for applying brand elements on accessories.    |
+| `application.advertising_campaigns.digital_ads` | application.advertising_campaigns   | Guidelines for incorporating brand elements in digital ads. |
+| `application.advertising_campaigns.print_ads` | application.advertising_campaigns    | Guidelines for incorporating brand elements in print ads.   |
+| `application.advertising_campaigns.billboards` | application.advertising_campaigns   | Rules for applying brand elements on billboards.            |
+| `application.advertising_campaigns.radio_tv_commercials` | application.advertising_campaigns | Guidelines for radio/TV commercials.                       |
+| `application.recruitment_materials.job_postings` | application.recruitment_materials  | Guidelines for applying brand elements in job postings.   |
+| `application.recruitment_materials.videos` | application.recruitment_materials     | Guidelines for applying brand elements in recruitment videos. |
 | `application.recruitment_materials.onboarding_kits` | application.recruitment_materials | Branding guidelines for onboarding kits.                 |
-| `application.training.training_materials` | application.training_and_e-learning | Guidelines for training materials.                          |
-| `application.training.e_learning_modules` | application.training_and_e-learning | Guidelines for e-learning modules.                          |
-| `application.press_releases.press_statements` | application.press_releases_and_pr | Rules for creating press statements.                      |
-| `application.press_releases.media_kits` | application.press_releases_and_pr | Guidelines for creating media kits.                        |
-| `application.press_releases.interviews` | application.press_releases_and_pr | Guidelines for brand representation in interviews.         |
-| `application.investor_relations.presentations` | application.investor_relations | Branding guidelines for investor presentations.            |
-| `application.investor_relations.annual_reports` | application.investor_relations | Guidelines for branding in annual reports.                |
-| `application.videos.tutorials`          | application.videos_and_webinars | Guidelines for brand elements in tutorial videos.           |
-| `application.videos.webinars`           | application.videos_and_webinars | Guidelines for branding in webinar videos.                 |
-| `application.videos.promotional_videos` | application.videos_and_webinars | Guidelines for branding in promotional videos.             |
-| `application.podcasts.intros_outros`    | application.podcasts_and_audio_content | Guidelines for intros/outros in podcasts.            |
-| `application.podcasts.episodes`         | application.podcasts_and_audio_content | Guidelines for branding in podcast episodes.         |
-| `application.podcasts.audio_adverts`    | application.podcasts_and_audio_content | Guidelines for branding in audio adverts.             |
-| `application.physical_spaces.offices`   | application.physical_spaces | Standards for representing the brand in office environments. |
-| `application.physical_spaces.retail_stores` | application.physical_spaces | Standards for representing the brand in retail stores.   |
-| `application.physical_spaces.pop_up_shops` | application.physical_spaces | Guidelines for branding in pop-up shops.               |
-| `application.customer_support.scripts`  | application.customer_support_materials | Guidelines for applying brand elements in support scripts. |
-| `application.customer_support.faqs`     | application.customer_support_materials | Guidelines for branding FAQs.                            |
-| `application.web_banners`               | application.web_banners_and_ads | Rules for using brand elements in web banners.                |
-| `application.retention_ads`             | application.web_banners_and_ads | Guidelines for branding retargeting ads across platforms. |
-| `application.documents.letterheads`     | application.branded_documents | Guidelines for creating branded letterheads.             |
-| `application.documents.invoices`        | application.branded_documents | Guidelines for creating branded invoices.                |
-| `application.documents.reports`         | application.branded_documents | Guidelines for creating branded reports.                 |
-| `application.documents.contracts`       | application.branded_documents | Guidelines for creating branded contracts.               |
-| `application.employee_handbooks`        | application.employee_handbooks_and_guides | Guidelines for branded employee handbooks.         |
-| `application.training_manuals`          | application.employee_handbooks_and_guides | Branding guidelines for training manuals.               |
-| `application.digital_signage.events`    | application.digital_signage | Guidelines for digital signage at events.                  |
-| `application.digital_signage.offices`   | application.digital_signage | Guidelines for digital signage in office spaces.         |
-| `application.digital_signage.public_spaces` | application.digital_signage | Guidelines for digital signage in public spaces.       |
-| `application.generative_ai.prompt_templates` | application.generative_ai | Guidelines for using brand-specific prompt templates in AI. |
-| `application.generative_ai.validation_rules` | application.generative_ai | Validation rules to ensure AI-generated content is brand-compliant. |
+| `application.training_and_e-learning.training_materials` | application.training_and_e-learning | Guidelines for training materials.                          |
+| `application.training_and_e-learning.e_learning_modules` | application.training_and_e-learning | Guidelines for e-learning modules.                          |
+| `application.press_releases_and_pr.press_statements` | application.press_releases_and_pr | Rules for creating press statements.                      |
+| `application.press_releases_and_pr.media_kits` | application.press_releases_and_pr   | Guidelines for creating media kits.                        |
+| `application.press_releases_and_pr.interviews` | application.press_releases_and_pr   | Guidelines for brand representation in interviews.         |
+| `application.investor_relations.presentations` | application.investor_relations      | Branding guidelines for investor presentations.            |
+| `application.investor_relations.annual_reports` | application.investor_relations     | Guidelines for branding in annual reports.                |
+| `application.videos_and_webinars.tutorials` | application.videos_and_webinars      | Guidelines for brand elements in tutorial videos.           |
+| `application.videos_and_webinars.webinars` | application.videos_and_webinars      | Guidelines for branding in webinar videos.                 |
+| `application.videos_and_webinars.promotional_videos` | application.videos_and_webinars  | Guidelines for branding in promotional videos.             |
+| `application.podcasts_and_audio_content.intros_outros` | application.podcasts_and_audio_content | Guidelines for intros/outros in podcasts.            |
+| `application.podcasts_and_audio_content.episodes` | application.podcasts_and_audio_content | Guidelines for branding in podcast episodes.         |
+| `application.podcasts_and_audio_content.audio_adverts` | application.podcasts_and_audio_content | Guidelines for branding in audio adverts.             |
+| `application.physical_spaces.offices`   | application.physical_spaces            | Standards for representing the brand in office environments. |
+| `application.physical_spaces.retail_stores` | application.physical_spaces         | Standards for representing the brand in retail stores.   |
+| `application.physical_spaces.pop_up_shops` | application.physical_spaces          | Guidelines for branding in pop-up shops.               |
+| `application.customer_support_materials.scripts` | application.customer_support_materials | Guidelines for applying brand elements in support scripts. |
+| `application.customer_support_materials.faqs` | application.customer_support_materials | Guidelines for branding FAQs.                            |
+| `application.web_banners_and_ads.web_banners` | application.web_banners_and_ads     | Rules for using brand elements in web banners.                |
+| `application.web_banners_and_ads.retention_ads` | application.web_banners_and_ads    | Guidelines for branding retargeting ads across platforms. |
+| `application.branded_documents.letterheads` | application.branded_documents        | Guidelines for creating branded letterheads.             |
+| `application.branded_documents.invoices` | application.branded_documents         | Guidelines for creating branded invoices.                |
+| `application.branded_documents.reports` | application.branded_documents          | Guidelines for creating branded reports.                 |
+| `application.branded_documents.contracts` | application.branded_documents        | Guidelines for creating branded contracts.               |
+| `application.employee_handbooks_and_guides.employee_handbooks` | application.employee_handbooks_and_guides | Guidelines for branded employee handbooks.         |
+| `application.employee_handbooks_and_guides.training_manuals` | application.employee_handbooks_and_guides | Branding guidelines for training manuals.               |
+| `application.digital_signage.events`    | application.digital_signage             | Guidelines for digital signage at events.                  |
+| `application.digital_signage.offices`   | application.digital_signage             | Guidelines for digital signage in office spaces.         |
+| `application.digital_signage.public_spaces` | application.digital_signage          | Guidelines for digital signage in public spaces.       |
+| `application.generative_ai.prompt_templates` | application.generative_ai          | Guidelines for using brand-specific prompt templates in AI. |
+| `application.generative_ai.validation_rules` | application.generative_ai          | Validation rules to ensure AI-generated content is brand-compliant. |
 
 ## **Hierarchy and Inheritance in Data Uses**
 
