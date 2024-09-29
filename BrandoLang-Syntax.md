@@ -2,11 +2,11 @@
 
 This page provides a detailed description of the **BrandoLang Syntax**, helping you understand how to read or author brand guidelines effectively. The **Brando Language (BrandoLang)** is designed to be simple and straightforward, allowing brand managers, designers, copywriters, and developers to work seamlessly with brand guidelines.
 
-BrandoLang is primarily written in **YAML** format, chosen for its readability and flexibility in handling complex brand structures and elements. We also provide **JSON** equivalents to support machine-readability and integration with various systems.
+BrandoLang is initially written in **YAML** format by humans because of its readability and flexibility in handling complex brand structures and elements. We also provide **JSON** equivalents to support machine-readability and integration with various systems.
 
 ## **YAML and JSON: The Building Blocks of BrandoLang**
 
-BrandoLang uses both **YAML (Yet Another Markup Language - for humans)** and **JSON (JavaScript Object Notation - for machines)** configurations as its fundamental building blocks, making it intuitive and easy to define brand elements such as **Research, Strategy, Visual Identity, Verbal Identity,** and **Application Guidelines**. These structures ensure that even the most complex brand guidelines can be clearly expressed and consistently applied across your organisation.
+BrandoLang uses **YAML (Yet Another Markup Language - for humans)** and **JSON (JavaScript Object Notation - for machines)** configurations as its fundamental building blocks, making it intuitive and easy to define the core brand elements - **Research, Strategy, Visual Identity, Verbal Identity,** and **Application Guidelines**. These structures ensure that even the most complex brand guidelines can be clearly expressed and consistently applied across your organisation.
 
 ---
 
@@ -14,7 +14,7 @@ BrandoLang uses both **YAML (Yet Another Markup Language - for humans)** and **J
 
 The BrandoLang syntax relies on a predefined **taxonomy** that captures the essential aspects of brand guidelines. This taxonomy includes elements like **tone of voice, colour palettes, typography, messaging frameworks**, and other relevant brand components. It ensures that brand elements are described consistently, making it easy for both humans and AI systems to interpret and implement the guidelines.
 
-You can learn more about the **taxonomy structure** and how to extend it in the [BrandoLang Taxonomy Guide](#).
+You can learn more about the **taxonomy structure** and how to extend it in the [BrandoLang Taxonomy](BrandoLang Taxonomy).
 
 ---
 
