@@ -17,7 +17,7 @@ BrandoLang addresses these challenges by offering:
 
 ## **The Core Elements of BrandoLang**
 
-BrandoLang is built around six key element groups, each representing a crucial aspect of brand identity:
+BrandoLang is built around four key element groups, each representing a crucial aspect of brand identity:
 
 ### 1. **Brand Strategy**
 The **Brand Strategy** section serves as the foundation for building a strong and cohesive brand identity. It defines the core elements that guide how the brand is perceived, communicated, and experienced by its target audience. This section ensures that everyone involved in building or representing the brand understands its purpose, values, goals, and the way it should interact with the market.
