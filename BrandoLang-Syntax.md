@@ -4,7 +4,7 @@ This page provides a detailed description of the **BrandoLang Syntax**, helping 
 
 BrandoLang is initially written in **YAML** format by humans because of its readability and flexibility in handling complex brand structures and elements. We also provide **JSON** equivalents to support machine-readability and integration with various systems.
 
-## **YAML and JSON: The Building Blocks of BrandoLang**
+## **YAML and JSON: The BrandoLang Building Blocks**
 
 BrandoLang uses **YAML (Yet Another Markup Language - for humans)** and **JSON (JavaScript Object Notation - for machines)** configurations as its fundamental building blocks, making it intuitive and easy to define the core brand elements - **Research, Strategy, Visual Identity, Verbal Identity,** and **Application Guidelines**. These structures ensure that even the most complex brand guidelines can be clearly expressed and consistently applied across your organisation.
 
