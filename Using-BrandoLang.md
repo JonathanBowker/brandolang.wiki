@@ -22,7 +22,6 @@ The BrandoLang Data Uses are divided into five key categories that cover the ful
 ### **1. Brand Strategy Use**
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
 
-### **1A. Extended Table for Brand Strategy**
 
 | **Field**                 | **Type**             | **Description**                                                    |
 |:--------------------------|:--------------------|:--------------------------------------------------------------------|
