@@ -77,34 +77,7 @@ The **Visual Identity** category covers all the elements that define how your br
 | `icon_sets`                 | Object     | Details about specific icon sets used by the brand, including styles, sizes, and usage contexts. |
 
 
-### **2A. Extended Table for Visual Identity**
 
-| **Field**                 | **Type**             | **Description**                                                    |
-|:--------------------------|:--------------------|:--------------------------------------------------------------------|
-| `visual_identity.logo`                       | visual_identity       | Details and rules for using the brand's logos, including primary, secondary, monochrome, and icon versions. |
-| `visual_identity.colours`                    | visual_identity       | The brand's official colour palette, with hex codes, RGB values, CMYK values, and usage guidelines for digital and print. |
-| `visual_identity.typography`                 | visual_identity       | Specifications for the brand's fonts, sizes, styles, line heights, and spacing for headings, body text, and captions. |
-| `visual_identity.imagery`                    | visual_identity       | Guidelines for photography, illustrations, and other imagery styles that represent the brand’s visual identity. |
-| `visual_identity.photography`                | visual_identity       | Comprehensive guidelines for how photography should represent the brand, including style, composition, lighting, subjects, and post-processing techniques. |
-| `visual_identity.iconography`                | visual_identity       | Rules and specifications for using icons, including sizes, styles, colours, and contexts of use. |
-| `visual_identity.patterns_and_textures`      | visual_identity       | Approved patterns, textures, and background elements, with details on how to apply them across brand materials. |
-| `visual_identity.animations_and_motion`      | visual_identity       | Guidelines for using animations and motion graphics, including styles, transition effects, and animation speed. |
-| `visual_identity.illustrations`              | visual_identity       | Details about the brand's illustration style, including line weights, colours, and subject matter. |
-| `visual_identity.infographics`               | visual_identity       | Rules for creating infographics, including colour schemes, typography, icon usage, and data representation styles. |
-| `visual_identity.layout_and_grids`           | visual_identity       | Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials. |
-| `visual_identity.buttons_and_ctas`           | visual_identity       | Specifications for button styles, call-to-action (CTA) elements, hover effects, and interaction states. |
-| `visual_identity.charts_and_graphs`          | visual_identity       | Instructions for maintaining consistency in data visualisations, including colour schemes and fonts. |
-| `visual_identity.backgrounds`                | visual_identity       | Approved background styles, colours, gradients, and patterns that can be used in brand materials. |
-| `visual_identity.video_style`                | visual_identity       | Guidelines for video content, including video resolution, frame rates, overlay styles, and overall branding in videos. |
-| `visual_identity.borders_and_lines`          | visual_identity       | Rules for using borders, lines, and dividers, including thickness, colour, and style. |
-| `visual_identity.shadow_and_lighting`        | visual_identity       | Guidelines for applying shadows and lighting effects to maintain consistency in visual identity. |
-| `visual_identity.image_filters`              | visual_identity       | Specifications for using filters and overlays on imagery to ensure visual consistency. |
-| `visual_identity.watermarks`                 | visual_identity       | Instructions on how and where to apply watermarks to protect brand assets without overpowering the imagery. |
-| `visual_identity.3d_elements`                | visual_identity       | Guidelines for incorporating 3D elements, including style, colours, and how they interact with other visual elements. |
-| `visual_identity.brand_environment_designs`  | visual_identity       | Standards for representing the brand identity in physical spaces like office designs, event booths, and retail stores. |
-| `visual_identity.icon_sets`                  | visual_identity       | Details about specific icon sets used by the brand, including styles, sizes, and usage contexts. |
-
-This addition ensures that **photography** is clearly defined and integrated into the broader visual identity guidelines, providing detailed instructions for maintaining a consistent photographic style across all brand touchpoints.
 
 ## **3. Verbal Identity**
 
