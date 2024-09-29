@@ -17,7 +17,7 @@ BrandoLang Data Uses are **hierarchical**, meaning you can define them broadly o
 
 ### **Core BrandoLang Categories**
 
-The BrandoLang Data Uses are divided into several key categories that cover the full range of how brand elements might be applied:
+The BrandoLang Data Uses are divided into five key categories that cover the full range of how brand elements might be applied:
 
 ### **1. Research Use**
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
