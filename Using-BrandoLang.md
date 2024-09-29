@@ -208,7 +208,7 @@ application:
 
 #### **YAML Example for Humans**
 ```yaml
-visual:
+visual_identity:
   logo:
     primary_logo:
       usage: "Use on all official documents, ensuring a clear space of 10px around the logo."
@@ -231,7 +231,7 @@ application:
 #### **JSON Equivalent for Machines**
 ```json
 {
-  "visual": {
+  "visual_identity": {
     "logo": {
       "primary_logo": {
         "usage": "Use on all official documents, ensuring a clear space of 10px around the logo."
