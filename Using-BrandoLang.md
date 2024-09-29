@@ -77,7 +77,7 @@ BrandoLang's data architecture is designed to be **hierarchical**, allowing you 
 
 ### **Example: Applying BrandoLang Data to Social Media**
 
-#### **YAML Example**
+#### **YAML Example for Humans**
 ```yaml
 application:
   social_media:
@@ -89,7 +89,7 @@ application:
         colours: "Use only the primary brand colours."
 ```
 
-#### **JSON Equivalent**
+#### **JSON Equivalent for Machines**
 ```json
 {
   "application": {
@@ -115,7 +115,7 @@ The BrandoLang Data Uses structure is **extensible**, meaning you can add custom
 
 ### **Customising BrandoLang Data Uses Example**
 
-#### **YAML Example**
+#### **YAML Example for Humans**
 ```yaml
 application:
   packaging:
@@ -124,7 +124,7 @@ application:
       colour_scheme: "Use only earth tones from the secondary colour palette."
 ```
 
-#### **JSON Equivalent**
+#### **JSON Equivalent for Machines**
 ```json
 {
   "application": {
@@ -148,7 +148,7 @@ application:
 
 ## **Example of a Complete BrandoLang Data Use Configuration**
 
-### **YAML Example**
+### **YAML Example for Humans**
 ```yaml
 visual:
   logo:
@@ -170,7 +170,7 @@ application:
       caption_tone: "Friendly and engaging, with a touch of humour."
 ```
 
-### **JSON Equivalent**
+### **JSON Equivalent for Machines**
 ```json
 {
   "visual": {
