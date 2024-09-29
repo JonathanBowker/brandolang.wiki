@@ -6,7 +6,7 @@ The purpose of the **Brando Language (BrandoLang)** is to provide a 'data model'
 
 By providing a unified framework, BrandoLang simplifies the process of defining brand elements - **strategy, visual identity, verbal identity** and **application guidelines** in a way that humans and machines understand. This makes it easier to ensure that brand guidelines are correctly interpreted and applied by both human creators and generative AI systems.
 
-## **Why BrandoLang?**
+## **Why does BrandoLang exist?**
 
 Brand management is a complex process that involves various elements, from visual design to tone of voice, across multiple platforms. This complexity is compounded when different teams, departments, or external partners work on brand-related tasks, leading to inconsistencies,  misinterpretations and, at worst, legal issues.
 
@@ -21,13 +21,13 @@ BrandoLang is built around six key element groups, each representing a crucial a
 
 
 ### 1. **Research**
-Research covers the **3Cs - Company, Customers, and Competitors**. This ensures brand positioning is aligned with the organisation's strengths, customer needs, and market differentiation.
-- **Company**: The key factors that will ensure brands are successful. .
+Research covers **Customers, Competitors, and Company (3Cs framework)**. This ensures brand positioning is aligned with the organisation's strengths, customer needs, and market differentiation.
 - **Customers**: Understanding customers and their needs for relevant messaging.
 - **Competitors**: Where the brand stands in relation to its competition. 
+- **Company**: The key factors that will ensure brands are successful.
 
-### 2. **Strategy**
-The Strategy component defines the brand's **mission, vision, values, positioning**, and **messaging frameworks**. 
+### 2. **Brand Strategy**
+The Brand Strategy component defines the brand's **mission, vision, values, positioning**, and **messaging frameworks**. 
 
 - **Mission**: The overarching purpose of the brand.
 - **Vision**: The long-term aspirations and goals.
@@ -55,13 +55,11 @@ The Application section details how brand elements are applied across different 
 - **Marketing Materials**: Rules for brochures, posters, and advertisements.
 - **Digital Platforms**: Guidelines for website design, app interfaces, and email signatures.
 - **Internal Communications**: Templates for employee emails, memos, and internal presentations.
-- **Prompt Templates**: Predefined instructions for generating branded content.
-- **Quality Assurance**: Checks for tone, style, and visual consistency.
-- **Validation Tools**: Tools and techniques to ensure content meets brand standards.
+- **Generative AI**: Predefined instructions and controls for generating branded content with AI.
 
 ## **How Does BrandoLang Work?**
 
-BrandoLang is designed to be both **human-readable** and **machine-readable**, allowing seamless integration into your brand management and generative AI workflows. Here’s how it can be used:
+BrandoLang is designed to be both **human and machine readable**, allowing seamless integration into your brand management and generative AI workflows. Here’s how it can be used:
 
 ### 1. **Define Your Brand Guidelines**
 Brand managers, designers, and copywriters can use BrandoLang to define every aspect of the brand, from the tone of voice to logo usage rules. These definitions are stored in a structured format - **JSON** and/or **YAML**, making it easy to share, implement and understand across your organisation.
@@ -79,7 +77,7 @@ BrandoLang uses a **hierarchical taxonomy** to categorise brand elements, making
 | **Category**       | **Description**                                        |
 |--------------------|--------------------------------------------------------|
 | Research           | Brand positioning framework for Company, Customer, and Competitor research and analysis. |
-| Strategy           | The brand's mission, vision, values, positioning, and messaging framework. |
+| Brand Strategy     | The brand's mission, vision, values, positioning, and messaging framework. |
 | Visual Identity    | Guidelines for logos, colours, typography, and imagery.  |
 | Verbal Identity    | Tone of voice, vocabulary, copywriting rules, and storytelling principles. |
 | Application        | Instructions for applying brand elements across generative AI and other platforms. |
