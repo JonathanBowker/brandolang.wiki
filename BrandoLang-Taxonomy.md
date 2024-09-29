@@ -30,7 +30,7 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 | `brand_promise`           | String               | A concise statement that captures the brand's commitment to its customers and what they can expect. |
 | `target_audience`         | Object               | Details about the primary and secondary audiences the brand aims to reach, including demographics, psychographics, and needs. |
 | `brand_story`             | String               | The narrative that captures the brand’s history, evolution, and the journey that shaped its identity. |
-| `unique_selling_proposition (USP)` | String     | A statement that highlights the brand's unique benefits and why it's different from competitors. |
+| `unique_selling_proposition` | String     | A statement that highlights the brand's unique selling proposition (USP) benefits and why it's different from competitors. |
 | `brand_tone_and_voice`    | Object               | An overview of how the brand communicates, including tone descriptors (e.g., "authoritative," "casual") and examples. |
 | `brand_architecture`      | Object               | The structure of how the brand’s various products, sub-brands, or services relate to each other (e.g., branded house, house of brands). |
 | `competitive_analysis`    | Object               | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
