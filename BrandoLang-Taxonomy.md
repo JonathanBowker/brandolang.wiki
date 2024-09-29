@@ -57,7 +57,7 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 | `brand_strategy.brand_promise`          | brand_strategy        | A concise statement that captures the brand's commitment to its customers and what they can expect. |
 | `brand_strategy.target_audience`        | brand_strategy        | Details about the primary and secondary audiences, including demographics, psychographics, and needs. |
 | `brand_strategy.brand_story`            | brand_strategy        | The narrative that captures the brand’s history, evolution, and the journey that shaped its identity. |
-| `brand_strategy.unique_selling_proposition (USP)` | brand_strategy | A statement that highlights the brand's unique benefits and why it's different from competitors. |
+| `brand_strategy.unique_selling_proposition` | brand_strategy | A statement that highlights the brand's unique selling proposition (USP) benefits and why it's different from competitors. |
 | `brand_strategy.brand_tone_and_voice`   | brand_strategy        | An overview of how the brand communicates, including tone descriptors and examples. |
 | `brand_strategy.brand_architecture`     | brand_strategy        | The structure of how the brand’s products, sub-brands, or services relate to each other. |
 | `brand_strategy.competitive_analysis`   | brand_strategy        | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
