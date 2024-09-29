@@ -15,7 +15,7 @@ The Data Uses category is essential for understanding how brand elements should 
 
 BrandoLang Data Uses are **hierarchical**, meaning you can define them broadly or with more specificity, depending on how detailed your brand applications need to be. For instance, you might specify that your logo should be used differently in **social media posts** compared to **printed brochures**.
 
-### **Core BrandoLang Data Use Categories**
+### **Core BrandoLang Categories**
 
 The BrandoLang Data Uses are divided into several key categories that cover the full range of how brand elements might be applied:
 
