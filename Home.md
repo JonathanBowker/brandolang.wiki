@@ -1,4 +1,4 @@
-# The Standard Language for Brand Guidelines
+# BrandoLang - The Standard Language for Brand Guidelines
 
 The motivation of **BrandoLang** is to provide a 'data model' or an 'ontology' of brand concepts for interoperable representation, exchange of information and control of Brand Guidelines when using of AI technologies.
 
