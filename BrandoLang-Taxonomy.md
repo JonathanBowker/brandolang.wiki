@@ -1,4 +1,4 @@
-# **BrandoLang Taxonomy**
+# **Understanding BrandoLang Taxonomy**
 
 ## **Introduction to the BrandoLang Taxonomy**
 
