@@ -125,7 +125,7 @@ The **Application** section outlines how brand elements are used across various 
 
 ## **How Does BrandoLang Work?**
 
-BrandoLang is designed to be **human and machine readable** to allow seamless integration into your brand management and generative AI workflows. Here’s how it can be used:
+BrandoLang is designed to be **human and machine readable**, and allow seamless integration into your brand management and generative AI workflows. Here’s how it can be used:
 
 ### 1. **Define Your Brand Guidelines**
 Brand managers, designers, and copywriters can use BrandoLang to define every aspect of the brand, from the tone of voice to logo usage rules. These definitions are stored in a structured format - **JSON** and/or **YAML**, making it easy to share, implement and understand across your organisation.
