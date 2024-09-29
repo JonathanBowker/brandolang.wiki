@@ -18,9 +18,9 @@ You can learn more about the **taxonomy structure** and how to extend it in the 
 
 ---
 
-## **Dot Separation and Snake_Case**
+## **Dot Notation and Snake_Case**
 
-BrandoLang uses **dot separation** and **snake_case** for its declarations, ensuring that guidelines are both human-readable and machine-friendly.
+BrandoLang uses **dot notation** and **snake_case** for its declarations, ensuring that guidelines are both human-readable and machine-friendly.
 
 - **Dot Separation**: Used to represent hierarchical structures. For example, defining a brand's tone of voice as `verbal_identity.tone_of_voice` or specifying a colour as `visual_identity.colours.primary`.
 - **Snake_Case**: Used for compound labels, such as `brand_strategy` or `messaging_framework`.
@@ -29,7 +29,7 @@ BrandoLang uses **dot separation** and **snake_case** for its declarations, ensu
 
 To describe the primary colour in your brand's palette:
 
-#### **YAML Example**
+#### **YAML Example for Humans**
 ```yaml
 visual_identity:
   colours:
@@ -38,7 +38,7 @@ visual_identity:
       hex_code: "#34A853"
 ```
 
-#### **JSON Equivalent**
+#### **JSON Equivalent for Machines****
 ```json
 {
   "visual_identity": {
@@ -91,7 +91,7 @@ visual_identity:
 
 BrandoLang allows you to define multiple values using lists. This is helpful when a brand element applies to more than one category or attribute.
 
-#### **YAML Example**
+#### **YAML Example for Humans****
 ```yaml
 visual_identity:
   colours:
@@ -102,7 +102,7 @@ visual_identity:
         hex_code: "#8D6E63"
 ```
 
-#### **JSON Equivalent**
+#### **JSON Equivalent for Machines****
 ```json
 {
   "visual_identity": {
