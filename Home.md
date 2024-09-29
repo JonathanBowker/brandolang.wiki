@@ -141,8 +141,7 @@ BrandoLang can be integrated with **design workflow and collaboration systems**,
 BrandoLang uses a **hierarchical taxonomy** to categorise brand elements, making it adaptable to various levels of complexity. This taxonomy allows you to define brand elements broadly or in granular detail:
 
 | **Category**       | **Description**                                        |
-|--------------------|--------------------------------------------------------|
-| Research           | Brand positioning framework for Company, Customer, and Competitor research and analysis. |
+|:-------------------|:-------------------------------------------------------|
 | Brand Strategy     | The brand's mission, vision, values, positioning, and messaging framework. |
 | Visual Identity    | Guidelines for logos, colours, typography, and imagery.  |
 | Verbal Identity    | Tone of voice, vocabulary, copywriting rules, and storytelling principles. |
