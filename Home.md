@@ -1,6 +1,6 @@
 # BrandoLang - Standard Language for Brand Guidelines
 
-The purpose of the **Brando Language (BrandoLang)** is to provide a 'data model' or an 'ontology' of brand elements for interoperable representation, exchange of information and control of brand guidelines when using of AI technologies.
+The purpose of the **Brando Language (BrandoLang)** is to provide a 'data model' or an 'ontology' of brand elements for interoperable representation, exchange of information and control of brand guidelines when using AI technologies.
 
 **BrandoLang** is a high-level **description language** designed specifically for capturing, managing, and applying brand guidelines in AI environments. It provides a **structured vocabulary** and **taxonomy** that enables brands to maintain **consistency, clarity, control and compliance** over their identity across different AI touch points wether it is for copy, imagery, audio and video design assets, or marketing materials.
 
