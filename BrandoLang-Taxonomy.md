@@ -1,6 +1,4 @@
-# **Understanding BrandoLang Taxonomy**
-
-## **Introduction to the BrandoLang Taxonomy**
+# Introduction to the BrandoLang Taxonomy
 
 The **BrandoLang Taxonomy** provides a structured and hierarchical vocabulary for defining and managing your brand's guidelines. It’s designed to capture every aspect of your brand's **Research, Strategy, Visual Identity, Verbal Identity, and Application**, ensuring that every element of your brand is consistently represented across all platforms, whether it's human designed or AI generated content.
 
