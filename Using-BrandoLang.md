@@ -168,7 +168,6 @@ application:
 }
 ```
 
----
 
 ## **Extending BrandoLang Data Use**
 
@@ -198,8 +197,6 @@ application:
   }
 }
 ```
-
----
 
 ## **Best Practices for Using BrandoLang Data**
 
@@ -264,7 +261,5 @@ application:
   }
 }
 ```
-
----
 
 The inclusion of both **YAML** and **JSON** formats ensures flexibility and accessibility, catering to different systems and preferences. By utilising these formats, BrandoLang offers a comprehensive and adaptable framework for maintaining brand consistency across all channels and applications.
