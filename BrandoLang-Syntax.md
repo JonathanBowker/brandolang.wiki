@@ -14,7 +14,7 @@ BrandoLang uses **YAML (Yet Another Markup Language - for humans)** and **JSON (
 
 The BrandoLang syntax relies on a predefined **taxonomy** that captures the essential aspects of brand guidelines. This taxonomy includes elements like **tone of voice, colour palettes, typography, messaging frameworks**, and other relevant brand components. It ensures that brand elements are described consistently, making it easy for both humans and AI systems to interpret and implement the guidelines.
 
-You can learn more about the **taxonomy structure** and how to extend it in the[BrandoLang Taxonomy](BrandoLang Taxonomy)(BrandoLang Taxonomy).
+You can learn more about the **taxonomy structure** and how to use BrandoLang.
 
 ---
 
