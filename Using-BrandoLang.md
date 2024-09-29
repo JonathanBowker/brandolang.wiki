@@ -22,11 +22,33 @@ The BrandoLang Data Uses are divided into five key categories that cover the ful
 ### **1. Brand Strategy Use**
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
 
-| **Label**                            | **Parent Key**     | **Description**                                        |
-|--------------------------------------|--------------------|--------------------------------------------------------|
-| `brand_strategy.mission_statements`  | brand_strategy     | How the brand’s mission should be communicated in various contexts.|
-| `brand_strategy.taglines`            | brand_strategy     | Where and how to use brand taglines effectively.       |
-| `brand_strategy.positioning`         | brand_strategy     | How to communicate brand positioning in different channels. |
+### **1A. Extended Table for Brand Strategy**
+
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
+| `brand_strategy.mission`                | brand_strategy        | The brand's overarching purpose, defining why it exists and what it aims to achieve. |
+| `brand_strategy.vision`                 | brand_strategy        | The long-term goals and aspirations that the brand strives to accomplish in the future. |
+| `brand_strategy.values`                 | brand_strategy        | The core principles and beliefs that guide the brand's actions, decisions, and messaging. |
+| `brand_strategy.positioning`            | brand_strategy        | The brand's positioning in the market, including how it differentiates itself from competitors and resonates with customers. |
+| `brand_strategy.brand_personality`      | brand_strategy        | Characteristics that describe the brand as if it were a person, such as traits like "friendly," "innovative," or "trustworthy." |
+| `brand_strategy.brand_promise`          | brand_strategy        | A concise statement that captures the brand's commitment to its customers and what they can expect. |
+| `brand_strategy.target_audience`        | brand_strategy        | Details about the primary and secondary audiences, including demographics, psychographics, and needs. |
+| `brand_strategy.brand_story`            | brand_strategy        | The narrative that captures the brand’s history, evolution, and the journey that shaped its identity. |
+| `brand_strategy.unique_selling_proposition` | brand_strategy | A statement that highlights the brand's unique selling proposition (USP) benefits and why it's different from competitors. |
+| `brand_strategy.brand_tone_and_voice`   | brand_strategy        | An overview of how the brand communicates, including tone descriptors and examples. |
+| `brand_strategy.brand_architecture`     | brand_strategy        | The structure of how the brand’s products, sub-brands, or services relate to each other. |
+| `brand_strategy.competitive_analysis`   | brand_strategy        | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
+| `brand_strategy.customer_insights`      | brand_strategy        | Research and insights about customer preferences, needs, pain points, and behaviours. |
+| `brand_strategy.company_analysis`       | brand_strategy        | An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities. |
+| `brand_strategy.brand_goals_and_objectives` | brand_strategy     | Short-term and long-term goals that the brand aims to achieve, including measurable KPIs. |
+| `brand_strategy.brand_tagline`          | brand_strategy        | A concise, memorable phrase that encapsulates the essence of the brand's message. |
+| `brand_strategy.market_analysis`        | brand_strategy        | An overview of the brand’s market landscape, including trends, opportunities, and threats. |
+| `brand_strategy.value_proposition`      | brand_strategy        | A clear explanation of the benefits and value the brand offers to its customers. |
+| `brand_strategy.brand_experience`       | brand_strategy        | Guidelines on how the brand should be experienced across different touchpoints. |
+| `brand_strategy.emotional_benefits`     | brand_strategy        | The emotional advantages or feelings that customers should associate with the brand. |
+| `brand_strategy.functional_benefits`    | brand_strategy        | The practical and tangible benefits that the brand offers to its customers. |
+| `brand_strategy.key_messages`           | brand_strategy        | The main points or messages that the brand wants to communicate consistently. |
+
 
 ### **2. Visual Identity Use**
 Covers how visual brand elements, such as logos, colours, and typography, should be used across different media and platforms.
