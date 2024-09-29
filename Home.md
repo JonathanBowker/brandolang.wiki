@@ -1,10 +1,10 @@
-# BrandoLang - The Standard Language for Brand Guidelines
+# BrandoLang - Standard Language for Brand Guidelines
 
-The motivation of **BrandoLang** is to provide a 'data model' or an 'ontology' of brand elements for interoperable representation, exchange of information and control of Brand Guidelines when using of AI technologies.
+The motivation of **BrandoLang** is to provide a 'data model' or an 'ontology' of brand elements for interoperable representation, exchange of information and control of brand guidelines when using of AI technologies.
 
 **BrandoLang** is a high-level **description language** designed specifically for capturing, managing, and applying brand guidelines in AI environments. It provides a **structured vocabulary** and **taxonomy** that enables brands to maintain **consistency, clarity, control and compliance** over their identity across different AI touch points wether it is for copy, imagery, audio and video design assets, or marketing materials.
 
-By providing a unified framework, BrandoLang simplifies the process of defining brand elements - **strategy, visual identity, verbal identity and application guidelines in a way that humans and machines understand. This makes it easier to ensure that brand guidelines are correctly interpreted and applied by both human creators and generative AI systems.
+By providing a unified framework, BrandoLang simplifies the process of defining brand elements - **strategy, visual identity, verbal identity** and **application guidelines** in a way that humans and machines understand. This makes it easier to ensure that brand guidelines are correctly interpreted and applied by both human creators and generative AI systems.
 
 ## **Why BrandoLang?**
 
@@ -22,6 +22,9 @@ BrandoLang is built around six key element groups, each representing a crucial a
 
 ### 1. **Research**
 Research covers the **3Cs - Company, Customers, and Competitors**. This ensures brand positioning is aligned with the organisation's strengths, customer needs, and market differentiation.
+- **Company**: The key factors that will ensure brands are successful. .
+- **Customers**: Understanding customers and their needs for relevant messaging.
+- **Competitors**: Where the brand stands in relation to its competition. 
 
 ### 2. **Strategy**
 The Strategy component defines the brand's **mission, vision, values, positioning**, and **messaging frameworks**. 
