@@ -8,7 +8,6 @@ BrandoLang is initially written in **YAML** format by humans because of its read
 
 BrandoLang uses **YAML (Yet Another Markup Language - for humans)** and **JSON (JavaScript Object Notation - for machines)** configurations as its fundamental building blocks, making it intuitive and easy to define the core brand elements - **Research, Strategy, Visual Identity, Verbal Identity,** and **Application Guidelines**. These structures ensure that even the most complex brand guidelines can be clearly expressed and consistently applied across your organisation.
 
----
 
 ## **BrandoLang Taxonomy**
 
@@ -16,7 +15,6 @@ The BrandoLang syntax relies on a predefined **taxonomy** that captures the esse
 
 You can learn more about the **taxonomy structure** and how to use BrandoLang.
 
----
 
 ## **Dot Notation and Snake_Case**
 
@@ -52,7 +50,6 @@ visual_identity:
 }
 ```
 
----
 
 ## **Key-Value Pairs in BrandoLang**
 
@@ -85,7 +82,6 @@ visual_identity:
 }
 ```
 
----
 
 ### **Defining Multiple Values**
 
@@ -122,13 +118,11 @@ visual_identity:
 }
 ```
 
----
 
 ## **Character Encoding**
 
 BrandoLang configuration files must always be **UTF-8 encoded**. While the delimiters of the language use ASCII characters, BrandoLang accepts non-ASCII characters in keys, values, and comments. This flexibility ensures that any international characters, such as in brand names or descriptions, are fully supported.
 
----
 
 ## **Validating BrandoLang Syntax**
 
@@ -137,7 +131,6 @@ The BrandoLang syntax is designed to be **clear and logical**, but it’s essent
 - **Snake_Case** keeps compound labels readable and uniform.
 - Ensure that all keys match the predefined **BrandoLang taxonomy** to maintain consistency.
 
----
 
 ### **Example of a Complete BrandoLang Configuration**
 
@@ -214,7 +207,6 @@ organisation:
 }
 ```
 
----
 
 ## **Best Practices for Using BrandoLang Syntax**
 
