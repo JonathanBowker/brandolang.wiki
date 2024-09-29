@@ -11,7 +11,7 @@ The Data Uses category is essential for understanding how brand elements should 
 - **Guidance**: Provides clear instructions on how brand elements should be applied in different contexts, whether it's for social media, printed materials, or AI-generated content.
 - **Scalability**: Adapts to evolving brand requirements, allowing you to define new data uses as your brand grows.
 
-## **How BrandoLang Data Uses Work**
+## **How BrandoLang Uses**
 
 BrandoLang Data Uses are **hierarchical**, meaning you can define them broadly or with more specificity, depending on how detailed your brand applications need to be. For instance, you might specify that your logo should be used differently in **social media posts** compared to **printed brochures**.
 
