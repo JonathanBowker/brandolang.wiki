@@ -97,12 +97,31 @@ The **Verbal Identity** section defines the brand's tone of voice, key vocabular
 - **External Communications Tone**: Rules for maintaining brand tone in external communications like PR statements, investor relations, and partnerships.
 
 ### 4. **Application**
-The Application section details how brand elements are applied across different **platforms** and **content types**. This covers guidelines for humans or generative AI when creating or processing **social media posts, new articles, email campaigns, presentations etc** to ensure the brand is represented consistently.
+The **Application** section outlines how brand elements are used across various channels, ensuring that the brand is consistently represented in every context, whether in digital or physical formats. This section provides detailed guidelines for how the brand's identity should be maintained across different platforms, materials, and experiences.
 
-- **Marketing Materials**: Rules for brochures, posters, and advertisements.
-- **Digital Platforms**: Guidelines for website design, app interfaces, and email signatures.
-- **Internal Communications**: Templates for employee emails, memos, and internal presentations.
-- **Generative AI**: Predefined instructions and controls for generating branded content with AI.
+- **Social Media**: Guidelines for applying brand elements on various social media platforms like **LinkedIn, Twitter, Instagram, Facebook, and TikTok**, including how to maintain tone, imagery, logos, and consistent messaging.
+- **Marketing Materials**: Rules for using brand elements in **brochures, posters, flyers, and advertisements**, ensuring that all marketing collateral reflects the brand identity accurately.
+- **Digital Platforms**: Guidelines for applying brand identity on **websites, mobile apps, email templates, and other digital interfaces**, ensuring a cohesive digital presence across all online touchpoints.
+- **Internal Communications**: Instructions on how to apply brand elements in **internal communications** such as employee emails, newsletters, presentations, and memos to maintain a consistent brand identity within the organisation.
+- **Presentations and Slides**: Guidelines for using brand elements in **PowerPoint, Google Slides**, or other presentation software, ensuring that all presentations maintain brand consistency in terms of colours, fonts, logos, and imagery.
+- **Packaging and Labels**: Rules for applying brand elements to **product packaging, labels, and unboxing experiences**, ensuring that the brand is represented consistently across all packaging touchpoints.
+- **Events and Sponsorships**: Guidelines for representing the brand at **events, conferences, trade shows, and sponsorships**, including booth design, banners, and promotional materials, ensuring a strong and recognisable brand presence.
+- **Merchandise and Swag**: Instructions for applying brand elements on **branded merchandise, clothing, accessories, and giveaway items**, ensuring that all products reflect the brand accurately.
+- **Advertising Campaigns**: Guidelines for incorporating brand elements in **digital ads, print ads, billboards, and radio/TV commercials**, ensuring that advertising materials are consistent with the brand identity.
+- **Recruitment Materials**: Standards for applying the brand identity in **job postings, recruitment videos, onboarding kits**, and **career pages**, ensuring that the brand is presented consistently to potential employees.
+- **Training and E-Learning**: Guidelines for using brand elements in **training materials, e-learning modules, and educational resources**, ensuring that internal training materials reflect the brand identity.
+- **Press Releases and PR**: Rules for incorporating brand identity in **press releases, media kits, public statements**, and **interviews**, ensuring that all public communications maintain brand consistency.
+- **Investor Relations**: Guidelines for applying brand elements in **investor presentations, annual reports, and shareholder communications**, ensuring a professional and branded appearance in all investor-facing materials.
+- **Videos and Webinars**: Specifications for using brand elements in **video content, webinars, tutorials, and other multimedia formats**, ensuring that visual and verbal elements are consistently branded.
+- **Podcasts and Audio Content**: Guidelines for maintaining brand identity in **podcast episodes, intros/outros**, and other audio content, ensuring that the brand’s voice is consistent in all audio-related channels.
+- **Physical Spaces**: Standards for representing the brand in **physical environments** such as offices, retail stores, pop-up shops, and branded environments, ensuring a cohesive brand experience in the physical world.
+- **Packaging Designs**: Detailed instructions for using brand elements in **product packaging**, including **boxes, bags, wrapping, and inserts**, ensuring that packaging materials are branded consistently.
+- **Customer Support Materials**: Guidelines for applying brand identity in **customer support scripts, FAQs, help desk articles**, and **live chat interactions**, ensuring consistent brand representation in all customer service interactions.
+- **Web Banners and Ads**: Rules for incorporating brand elements in **web banners, display ads**, and **retargeting ads** across different platforms, ensuring that online advertising remains on-brand.
+- **Branded Documents**: Guidelines for creating branded documents such as **letterheads, invoices, reports, contracts**, and **forms**, ensuring that all official documents reflect the brand’s identity.
+- **Employee Handbooks and Guides**: Standards for applying brand elements in **employee handbooks, training manuals**, and **company guides**, ensuring internal documents align with the brand.
+- **Digital Signage**: Instructions for using brand elements in **digital signage** for events, offices, and public spaces, ensuring that the brand's visual identity is maintained in all digital displays.
+- **Generative AI**: Guidelines for applying brand identity when using **generative AI**, including **prompt templates, validation rules**, and **quality assurance processes** for content creation. This ensures that AI-generated content, whether it’s text or imagery, aligns with the brand’s guidelines.
 
 ## **How Does BrandoLang Work?**
 
