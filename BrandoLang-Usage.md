@@ -105,7 +105,7 @@ Details how verbal elements, such as tone of voice, vocabulary, and boilerplate 
 
 ### **4. Application Use**
 
-Describes how brand elements should be applied across various marketing materials, digital platforms, social media, and internal communications.
+Describes how brand elements should be applied across various marketing materials, digital platforms, social media, internal communications and use of generative AI.
 
 | **Label**                               | **Parent Key**                         | **Description**                                                    |
 |:----------------------------------------|:---------------------------------------|:-------------------------------------------------------------------|
