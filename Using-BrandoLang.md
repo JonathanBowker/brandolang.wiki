@@ -106,14 +106,31 @@ Details how verbal elements, such as tone of voice, vocabulary, and boilerplate 
 ### **4. Application Use**
 Describes how brand elements should be applied in various **marketing materials, digital platforms, social media**, and **internal communications**.
 
-| **Label**                                   | **Parent Key**        | **Description**                                                    |
-|---------------------------------------------|-----------------------|--------------------------------------------------------------------|
-| `application.social_media`                  | application            | How to apply brand elements on platforms like LinkedIn, Twitter, and Instagram.|
-| `application.marketing_materials`           | application            | Rules for using brand elements in brochures, posters, and flyers.  |
-| `application.digital_platforms`             | application            | Guidelines for applying brand identity on websites and mobile apps.|
-| `application.internal_communications`       | application            | How to apply brand elements in internal emails, presentations, and memos.|
-| `application.generative_ai`                 | application            | Guidelines for applying brand identity when using generative AI.|
-
+| **Field**                 | **Type**             | **Description**                                                    |
+|:--------------------------|:--------------------|:--------------------------------------------------------------------|
+| `application.social_media`                 | application           | Guidelines for applying brand elements on platforms like LinkedIn, Twitter, Instagram, Facebook, and TikTok. |
+| `application.marketing_materials`          | application           | Rules for using brand elements in brochures, posters, flyers, and advertisements. |
+| `application.digital_platforms`            | application           | Guidelines for applying brand identity on websites, mobile apps, email templates, and other digital interfaces. |
+| `application.internal_communications`      | application           | How to apply brand elements in internal communications such as employee emails, newsletters, presentations, and memos. |
+| `application.presentations_and_slides`     | application           | Guidelines for using brand elements in PowerPoint, Google Slides, or other presentation software. |
+| `application.packaging_and_labels`         | application           | Rules for applying brand elements to product packaging, labels, and unboxing experiences. |
+| `application.events_and_sponsorships`      | application           | Guidelines for representing the brand at events, conferences, trade shows, and sponsorships. |
+| `application.merchandise_and_swag`         | application           | Instructions for applying brand elements on branded merchandise, clothing, accessories, and giveaway items. |
+| `application.advertising_campaigns`        | application           | Guidelines for incorporating brand elements in digital ads, print ads, billboards, and radio/TV commercials. |
+| `application.recruitment_materials`        | application           | Standards for applying the brand identity in job postings, recruitment videos, onboarding kits, and career pages. |
+| `application.training_and_e-learning`      | application           | Guidelines for using brand elements in training materials, e-learning modules, and educational resources. |
+| `application.press_releases_and_pr`        | application           | Rules for incorporating brand identity in press releases, media kits, public statements, and interviews. |
+| `application.investor_relations`           | application           | Guidelines for applying brand elements in investor presentations, annual reports, and shareholder communications. |
+| `application.videos_and_webinars`          | application           | Specifications for using brand elements in video content, webinars, tutorials, and other multimedia formats. |
+| `application.podcasts_and_audio_content`   | application           | Guidelines for maintaining brand identity in podcast episodes, intros/outros, and other audio content. |
+| `application.physical_spaces`              | application           | Standards for representing the brand in physical environments like offices, retail stores, pop-up shops, and branded environments. |
+| `application.packaging_designs`            | application           | Detailed instructions for using brand elements in product packaging, including boxes, bags, wrapping, and inserts. |
+| `application.customer_support_materials`   | application           | Guidelines for applying brand identity in customer support scripts, FAQs, help desk articles, and live chat interactions. |
+| `application.web_banners_and_ads`          | application           | Rules for incorporating brand elements in web banners, display ads, and retargeting ads across different platforms. |
+| `application.branded_documents`            | application           | Guidelines for creating branded documents such as letterheads, invoices, reports, contracts, and forms. |
+| `application.employee_handbooks_and_guides` | application          | Standards for applying brand elements in employee handbooks, training manuals, and company guides. |
+| `application.digital_signage`              | application           | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
+| `application.generative_ai`                | application           | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes. |
 ---
 
 ## **Hierarchy and Inheritance in Data Uses**
