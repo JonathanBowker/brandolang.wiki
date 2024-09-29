@@ -29,14 +29,14 @@ Defines how elements related to brand strategy are utilised across different cha
 | `research.company`               | research           | How company strengths and weaknesses are leveraged to define brand identity. |
 
 
-### **2. Strategy Use**
+### **2. Brand Strategy Use**
 Defines how elements related to brand strategy are utilised across different channels, ensuring the brand’s mission, vision, and values are effectively communicated.
 
-| **Label**                        | **Parent Key**     | **Description**                                        |
-|----------------------------------|--------------------|--------------------------------------------------------|
-| `strategy.mission_statements`    | strategy           | How the brand’s mission should be communicated in various contexts.|
-| `strategy.taglines`              | strategy           | Where and how to use brand taglines effectively.       |
-| `strategy.positioning`           | strategy           | How to communicate brand positioning in different channels. |
+| **Label**                            | **Parent Key**     | **Description**                                        |
+|--------------------------------------|--------------------|--------------------------------------------------------|
+| `brand_strategy.mission_statements`  | brand_strategy     | How the brand’s mission should be communicated in various contexts.|
+| `brand_strategy.taglines`            | brand_strategy     | Where and how to use brand taglines effectively.       |
+| `brand_strategy.positioning`         | brand_strategy     | How to communicate brand positioning in different channels. |
 
 ### **3. Visual Identity Use**
 Covers how visual brand elements, such as logos, colours, and typography, should be used across different media and platforms.
