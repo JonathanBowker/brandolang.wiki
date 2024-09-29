@@ -27,9 +27,9 @@ The **Research** category hold research information from the 3Cs framework or st
 | `company`                     | Object.           | Company Details - strengths, weaknesses, competencies, propositions, attributes etc. |
 
 
-### **2. Strategy**
+### **2. Brand Strategy**
 
-The **Strategy** category defines the fundamental elements of your brand’s identity, including its **mission, vision, values**, and **positioning**. This section ensures that everyone understands what the brand stands for and how it differentiates itself in the market.
+The **Brand Strategy** category defines the fundamental elements of your brand’s identity, including its **mission, vision, values**, and **positioning**. This section ensures that everyone understands what the brand stands for and how it differentiates itself in the market.
 
 | **Field**                     | **Type**          | **Description**                                            |
 |-------------------------------|-------------------|----------------------------------------------------------|
