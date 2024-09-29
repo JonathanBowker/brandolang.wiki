@@ -19,22 +19,33 @@ BrandoLang addresses these challenges by offering:
 
 BrandoLang is built around six key element groups, each representing a crucial aspect of brand identity:
 
-
-### 1. **Research**
-Research covers **Customers, Competitors, and Company (3Cs framework)**. This ensures brand positioning is aligned with the organisation's strengths, customer needs, and market differentiation.
-- **Customers**: Understanding customers and their needs for relevant messaging.
-- **Competitors**: Where the brand stands in relation to its competition. 
-- **Company**: The key factors that will ensure brands are successful.
-
-### 2. **Brand Strategy**
+### 1. **Brand Strategy**
 The Brand Strategy component defines the brand's **mission, vision, values, positioning**, and **messaging frameworks**. 
+- **Mission**: The overarching purpose of the brand, defining why it exists and what it aims to achieve.
+- **Vision**: The long-term aspirations and goals the brand strives to accomplish in the future.
+- **Values**: Core principles and beliefs that guide the brand's actions, decisions, and messaging.
+- **Positioning**: How the brand wants to be perceived in the market, including how it differentiates itself from competitors and resonates with customers.
+- **Brand Personality**: Characteristics that describe the brand as if it were a person, such as traits like "friendly," "innovative," or "trustworthy."
+- **Brand Promise**: A concise statement that captures the brand's commitment to its customers and what they can expect.
+- **Target Audience**: Details about the primary and secondary audiences, including demographics, psychographics, needs, and preferences.
+- **Brand Story**: The narrative that captures the brand’s history, evolution, and the journey that shaped its identity.
+- **Unique Selling Proposition (USP)**: A statement that highlights the brand's unique benefits and why it's different from competitors.
+- **Brand Tone and Voice**: An overview of how the brand communicates, including tone descriptors and examples to maintain consistency across all messaging.
+- **Brand Architecture**: The structure of how the brand’s products, sub-brands, or services relate to each other.
+- **Competitive Analysis**: Insights into competitors, including their strengths, weaknesses, market position, and strategies.
+- **Compliance**: Guidelines ensuring the brand's alignment with legal, ethical, regulatory, and industry standards.
+- **Customer Insights**: Research and insights about customer preferences, needs, pain points, and behaviours.
+- **Company Analysis**: An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities.
+- **Brand Goals and Objectives**: Short-term and long-term goals that the brand aims to achieve, including measurable KPIs.
+- **Brand Tagline**: A concise, memorable phrase that encapsulates the essence of the brand's message.
+- **Market Analysis**: An overview of the brand’s market landscape, including trends, opportunities, and threats.
+- **Value Proposition**: A clear explanation of the benefits and value the brand offers to its customers.
+- **Brand Experience**: Guidelines on how the brand should be experienced across different touchpoints.
+- **Emotional Benefits**: The emotional advantages or feelings that customers should associate with the brand.
+- **Functional Benefits**: The practical and tangible benefits that the brand offers to its customers.
+- **Key Messages**: The main points or messages that the brand wants to communicate consistently.
 
-- **Mission**: The overarching purpose of the brand.
-- **Vision**: The long-term aspirations and goals.
-- **Values**: Core principles that guide actions and messaging.
-- **Positioning**: How the brand wants to be perceived in the market.
-
-### 3. **Visual Identity**
+### 2. **Visual Identity**
 Visual Identity covers all aspects of how the brand looks across different platforms, including **logos, colour palettes, typography**, and **imagery styles**. This ensures visual consistency and recognisability across all touchpoints.
 
 - **Logos**: Guidelines for using primary, secondary, and monochrome logos.
@@ -42,14 +53,14 @@ Visual Identity covers all aspects of how the brand looks across different platf
 - **Typography**: Fonts, sizes, line heights, and usage rules.
 - **Imagery**: Photography styles, graphic elements, and patterns.
 
-### 4. **Verbal Identity**
+### 3. **Verbal Identity**
 Verbal Identity defines the brand's **tone of voice**, **key vocabulary**, and **copywriting guidelines**. This ensures that every piece of written content aligns with the brand's personality and communicates the intended message consistently.
 
 - **Tone of Voice**: Descriptors and examples of how the brand speaks.
 - **Key Vocabulary**: Preferred and prohibited terms to maintain consistency.
 - **Boilerplate Copy**: Standardised phrases for "About Us" sections, product descriptions, and more.
 
-### 5. **Application**
+### 4. **Application**
 The Application section details how brand elements are applied across different **platforms** and **content types**. This covers guidelines for humans or generative AI when creating or processing **social media posts, new articles, email campaigns, presentations etc** to ensure the brand is represented consistently.
 
 - **Marketing Materials**: Rules for brochures, posters, and advertisements.
