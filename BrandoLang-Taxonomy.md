@@ -45,7 +45,7 @@ The **Visual Identity** category covers all the elements that define how your br
 | **Field**                     | **Type**          | **Description**                                            |
 |-------------------------------|-------------------|----------------------------------------------------------|
 | `logo`                        | Object            | Details and rules for using the brand's logos.            |
-| `colours`                     | Object            | The brand's official colour palette, with hex codes, RGB values, and usage guidelines. |
+| `colour`                     | Object            | The brand's official colour palette, with hex codes, RGB values, and usage guidelines. |
 | `typography`                  | Object            | Specifications for the brand's fonts, sizes, and styles.  |
 | `imagery`                     | Object            | Guidelines for photography, illustrations, and other imagery. |
 
