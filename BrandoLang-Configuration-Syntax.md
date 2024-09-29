@@ -1,6 +1,6 @@
 # **BrandoLang Configuration Syntax**
 
-This page provides a detailed description of the **BrandoLang Syntax**, helping you understand how to read or author brand guidelines effectively. The **BrandoLang language** is designed to be straightforward, allowing brand managers, designers, copywriters, and AI systems to work seamlessly with brand guidelines. 
+This page provides a detailed description of the **BrandoLang Syntax**, helping you understand how to read or author brand guidelines effectively. The **Brando Language** (BrandoLang) s designed to be straightforward, allowing brand managers, designers, copywriters, and AI systems to work seamlessly with brand guidelines. 
 
 BrandoLang is primarily written in **YAML** format but also , chosen for its readability and flexibility in handling complex brand structures and elements.
 
