@@ -20,7 +20,7 @@ BrandoLang addresses these challenges by offering:
 BrandoLang is built around six key element groups, each representing a crucial aspect of brand identity:
 
 ### 1. **Brand Strategy**
-The Brand Strategy component defines the brand's **mission, vision, values, positioning**, and **messaging frameworks**. 
+The **Brand Strategy** section serves as the foundation for building a strong and cohesive brand identity. It defines the core elements that guide how the brand is perceived, communicated, and experienced by its target audience. This section ensures that everyone involved in building or representing the brand understands its purpose, values, goals, and the way it should interact with the market.
 - **Mission**: The overarching purpose of the brand, defining why it exists and what it aims to achieve.
 - **Vision**: The long-term aspirations and goals the brand strives to accomplish in the future.
 - **Values**: Core principles and beliefs that guide the brand's actions, decisions, and messaging.
@@ -72,11 +72,29 @@ Visual Identity covers all aspects of how the brand looks across different platf
 - **Icon Sets**: Details about specific icon sets used by the brand, including styles, sizes, usage contexts, and how they should be applied across different materials.
 
 ### 3. **Verbal Identity**
-Verbal Identity defines the brand's **tone of voice**, **key vocabulary**, and **copywriting guidelines**. This ensures that every piece of written content aligns with the brand's personality and communicates the intended message consistently.
+The **Verbal Identity** section defines the brand's tone of voice, key vocabulary, storytelling guidelines, and copywriting standards. This ensures that every piece of written and spoken content aligns with the brand's personality, values, and messaging strategy, creating a consistent and recognisable voice across all touchpoints.
 
-- **Tone of Voice**: Descriptors and examples of how the brand speaks.
-- **Key Vocabulary**: Preferred and prohibited terms to maintain consistency.
-- **Boilerplate Copy**: Standardised phrases for "About Us" sections, product descriptions, and more.
+- **Tone of Voice**: Defines how the brand's tone should be expressed, including tone descriptors (e.g., friendly, authoritative) and practical examples to guide consistency.
+- **Key Vocabulary**: A list of preferred and prohibited terms that align with the brand’s messaging, ensuring language consistency across all content.
+- **Boilerplate Copy**: Pre-approved text for specific use cases, such as "About Us" sections, product descriptions, and company overviews, ensuring uniformity in frequently used content.
+- **Storytelling Guidelines**: Principles for narrating the brand’s story, ensuring consistent themes, tone, and message delivery across all brand communications.
+- **Social Media Guidelines**: Rules for maintaining brand tone and voice across different social media platforms, including hashtags, engagement styles, and post types.
+- **Email Signature Templates**: Templates and guidelines for creating consistent email signatures for employees, including sign-offs, taglines, and contact details.
+- **Customer Service Scripts**: Pre-approved phrases and guidelines to maintain brand tone during customer interactions, ensuring consistency across phone, email, and chat communications.
+- **Presentation Speech Guidelines**: Recommendations for maintaining brand tone and vocabulary in spoken presentations, webinars, and public speaking engagements.
+- **Content Pillars**: Core themes or topics that guide all content creation, ensuring alignment with the brand's values and messaging strategy.
+- **SEO Keywords**: A list of primary and secondary SEO keywords that should be integrated into brand messaging to maintain consistency across digital content.
+- **Advertising Copy Guidelines**: Instructions for creating ad copy that aligns with the brand's tone, style, and messaging for different advertising platforms.
+- **Press Release Templates**: Pre-defined templates and guidelines for writing press releases that accurately reflect the brand's voice and key messages.
+- **Blog Post Tone**: Specific guidelines for the tone, style, and structure of blog posts to ensure consistency in long-form content.
+- **Newsletter Tone**: Guidelines for maintaining the brand's tone and style in newsletters and email campaigns.
+- **FAQ Guidelines**: Instructions on how to maintain brand tone and vocabulary in frequently asked questions or support documents.
+- **Video Script Guidelines**: Rules for maintaining brand voice and messaging in video scripts, voiceovers, or subtitles.
+- **Podcast Transcription Tone**: Guidelines for how the brand's tone should be reflected in podcast transcriptions or summaries.
+- **Testimonial Format**: Standardised phrasing and tone for presenting customer testimonials and case studies.
+- **Quotes and Taglines**: Approved quotes, taglines, and short-form messaging that encapsulate the brand’s identity.
+- **Internal Communications Tone**: Guidelines for how the brand's tone should be reflected in internal communications such as emails, memos, and employee newsletters.
+- **External Communications Tone**: Rules for maintaining brand tone in external communications like PR statements, investor relations, and partnerships.
 
 ### 4. **Application**
 The Application section details how brand elements are applied across different **platforms** and **content types**. This covers guidelines for humans or generative AI when creating or processing **social media posts, new articles, email campaigns, presentations etc** to ensure the brand is represented consistently.
