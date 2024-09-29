@@ -4,7 +4,7 @@ The **BrandoLang Taxonomy** provides a structured and hierarchical vocabulary fo
 
 Using BrandoLang Taxonomy, ensures that your brand's identity is clearly articulated, making it easier for internal teams, partners, and AI systems to maintain consistency and alignment with your brand’s values and messaging.
 
-## **Why Use the BrandoLang Taxonomy?**
+## Why Use the BrandoLang Taxonomy?
 
 The BrandoLang Taxonomy serves as a **universal language** for defining brand guidelines, providing:
 
@@ -12,11 +12,11 @@ The BrandoLang Taxonomy serves as a **universal language** for defining brand gu
 - **Scalability**: Adapts to the evolving needs of your brand, allowing you to add new elements or categories as needed.
 - **Integration**: Enables seamless integration with design workflows, content management systems, generative AI chat systems, and collaboration tools.
 
-## **The Core Categories of BrandoLang Taxonomy**
+## The Core Categories of BrandoLang Taxonomy
 
 The BrandoLang Taxonomy is organised into five main categories, each covering a critical aspect of your brand guidelines:
 
-### **1. Brand Strategy**
+## 1. Brand Strategy
 
 The **Brand Strategy** category defines the fundamental elements of your brand’s identity, including its **mission, vision, values**, and **positioning**. This section ensures that everyone understands what the brand stands for and how it differentiates itself in the market.
 
@@ -72,7 +72,7 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 | `brand_strategy.functional_benefits`    | brand_strategy        | The practical and tangible benefits that the brand offers to its customers. |
 | `brand_strategy.key_messages`           | brand_strategy        | The main points or messages that the brand wants to communicate consistently. |
 
-### **2. Visual Identity**
+## **2. Visual Identity**
 
 The **Visual Identity** category covers all the elements that define how your brand looks and feels. This includes **logos, colours, typography**, and **imagery styles**, ensuring that your brand is represented visually in a consistent and recognisable way.
 
@@ -132,7 +132,7 @@ The **Visual Identity** category covers all the elements that define how your br
 
 This addition ensures that **photography** is clearly defined and integrated into the broader visual identity guidelines, providing detailed instructions for maintaining a consistent photographic style across all brand touchpoints.
 
-### **3. Verbal Identity**
+## **3. Verbal Identity**
 
 The **Verbal Identity** category captures how your brand communicates through language. This includes the brand’s **tone of voice, key vocabulary, storytelling guidelines**, and **boilerplate copy**, ensuring that your messaging is consistent across all written and spoken content.
 
@@ -187,7 +187,7 @@ The **Verbal Identity** category captures how your brand communicates through la
 | `verbal_identity.internal_communications_tone` | verbal_identity   | Guidelines for how the brand's tone should be reflected in internal communications such as emails, memos, and employee newsletters. |
 | `verbal_identity.external_communications_tone` | verbal_identity   | Rules for maintaining brand tone in external communications like PR statements and investor relations. |
 
-### **4. Application**
+## 4. Application
 
 The **Application** category outlines how brand elements are used across various channels, such as **social media, marketing materials, digital platforms**, and **internal communications**. This ensures that your brand is consistently represented in every context.
 
@@ -218,8 +218,6 @@ The **Application** category outlines how brand elements are used across various
 | `digital_signage`             | Object     | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
 | `generative_ai`               | Object     | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes for content creation. |
 
----
-
 ### **Extended Table for Application**
 
 | **Label**                                  | **Parent Key**        | **Description**                                                    |
@@ -249,7 +247,7 @@ The **Application** category outlines how brand elements are used across various
 | `application.generative_ai`                | application           | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes. |
 
 
-## **Extending the BrandoLang Taxonomy**
+## Extending the BrandoLang Taxonomy
 
 BrandoLang’s taxonomy is **extensible**, allowing you to add new elements, fields, or categories as your brand evolves. This ensures that your brand guidelines remain relevant and comprehensive, even as your brand adapts to new opportunities or markets.
 
