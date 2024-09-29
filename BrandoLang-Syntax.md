@@ -57,7 +57,7 @@ The **key-value pair** is the foundational structure in BrandoLang documents. Ea
 
 For example, to describe a **typography element** used for headings:
 
-### **YAML Example for Humans**
+#### **YAML Example for Humans**
 ```yaml
 visual_identity:
   typography:
@@ -67,7 +67,7 @@ visual_identity:
       line_height: "1.5"
 ```
 
-### **JSON Equivalent for Machines**
+#### **JSON Equivalent for Machines**
 ```json
 {
   "visual_identity": {
