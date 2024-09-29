@@ -20,8 +20,8 @@ BrandoLang addresses these challenges by offering:
 BrandoLang is built around six key element groups, each representing a crucial aspect of brand identity:
 
 
-### 1. **Analysis**
-Analysis covers the **3Cs - Company, Customers, and Competitors**. This ensures brand positioning is aligned with the organisation's strengths, customer needs, and market differentiation.
+### 1. ** Research**
+Research covers the **3Cs - Company, Customers, and Competitors**. This ensures brand positioning is aligned with the organisation's strengths, customer needs, and market differentiation.
 
 ### 2. **Strategy**
 The Strategy component defines the brand's **mission, vision, values, positioning**, and **messaging frameworks**. 
