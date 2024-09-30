@@ -33,7 +33,7 @@ The **Brand Strategy** category defines the fundamental elements of your brandâ€
 | `unique_selling_proposition` | String     | A statement that highlights the brand's unique selling proposition (USP) benefits and why it's different from competitors. |
 | `brand_tone_and_voice`    | Object               | An overview of how the brand communicates, including tone descriptors (e.g., "authoritative," "casual") and examples. |
 | `brand_architecture`      | Object               | The structure of how the brandâ€™s various products, sub-brands, or services relate to each other (e.g., branded house, house of brands). |
-| `competitive_analysis`    | Object               | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
+| `competitor_analysis`    | Object               | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
 | `customer_insights`       | Object               | Research and insights about customer preferences, needs, pain points, and behaviours that inform the brand's strategy. |
 | `company_analysis`        | Object               | An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities, ensuring alignment with the brand strategy. |
 | `brand_goals_and_objectives` | Object           | Short-term and long-term goals that the brand aims to achieve, including measurable KPIs. |
