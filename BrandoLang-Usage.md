@@ -34,7 +34,7 @@ Defines how elements related to brand strategy are utilised across different cha
 | `brand_strategy.unique_selling_proposition` | brand_strategy     | A statement that highlights the brand's USP benefits and why it's different from competitors.       |
 | `brand_strategy.brand_tone_and_voice`   | brand_strategy        | An overview of how the brand communicates, including tone descriptors and examples.                 |
 | `brand_strategy.brand_architecture`     | brand_strategy        | The structure of how the brand’s products, sub-brands, or services relate to each other.            |
-| `brand_strategy.competitive_analysis`   | brand_strategy        | Insights into competitors, including their strengths, weaknesses, and market position.             |
+| `brand_strategy.competitor_analysis`   | brand_strategy        | Insights into competitors, including their strengths, weaknesses, and market position.             |
 | `brand_strategy.compliance`   | brand_strategy        |Guidelines ensuring the brand's alignment with legal, ethical, regulatory, and industry standards.            |
 | `brand_strategy.customer_insights`      | brand_strategy        | Research about customer preferences, needs, pain points, and behaviours.                           |
 | `brand_strategy.company_analysis`       | brand_strategy        | An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities.|
