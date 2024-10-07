@@ -94,14 +94,14 @@ The **Verbal Identity** category captures how your brand communicates through la
 | `customer_service_scripts`    | String     | Pre-approved phrases and guidelines to maintain brand tone during customer interactions, ensuring consistency across phone, email, and chat communications. |
 | `presentation_speech_guidelines` | String  | Recommendations for maintaining brand tone and vocabulary in spoken presentations, webinars, and public speaking engagements. |
 | `content_pillars`             | String     | Core themes or topics that guide all content creation, ensuring alignment with the brand's values and messaging strategy. |
-| `seo_keywords`                | Array     | A list of primary and secondary SEO keywords that should be integrated into brand messaging to maintain consistency across digital content. |
+| `seo_keywords`                | String     | A list of primary and secondary SEO keywords that should be integrated into brand messaging to maintain consistency across digital content. |
 | `advertising_copy_guidelines` | String     | Instructions for creating ad copy that aligns with the brand's tone, style, and messaging for different advertising platforms. |
 | `press_release_templates`     | String     | Pre-defined templates and guidelines for writing press releases that accurately reflect the brand's voice and key messages. |
-| `blog_post_tone`              | Array     | Specific guidelines for the tone, style, and structure of blog posts to ensure consistency in long-form content. |
-| `newsletter_tone`             | Array     | Guidelines for maintaining the brand's tone and style in newsletters and email campaigns. |
+| `blog_post_tone`              | String     | Specific guidelines for the tone, style, and structure of blog posts to ensure consistency in long-form content. |
+| `newsletter_tone`             | String     | Guidelines for maintaining the brand's tone and style in newsletters and email campaigns. |
 | `faq_guidelines`              | String     | Instructions on how to maintain brand tone and vocabulary in frequently asked questions or support documents. |
 | `video_script_guidelines`     | String     | Rules for maintaining brand voice and messaging in video scripts, voiceovers, or subtitles. |
-| `podcast_transcription_tone`  | Array     | Guidelines for how the brand's tone should be reflected in podcast transcriptions or summaries. |
+| `podcast_transcription_tone`  | String     | Guidelines for how the brand's tone should be reflected in podcast transcriptions or summaries. |
 | `testimonial_format`          | String     | Standardised phrasing and tone for presenting customer testimonials and case studies. |
 | `quotes_and_taglines`         | String     | Approved quotes, taglines, and short-form messaging that encapsulate the brand’s identity. |
 | `internal_communications_tone` | String    | Guidelines for how the brand's tone should be reflected in internal communications such as emails, memos, and employee newsletters. |
