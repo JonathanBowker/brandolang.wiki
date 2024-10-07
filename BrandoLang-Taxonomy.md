@@ -1,20 +1,20 @@
-# Introduction to the BrandoLang Taxonomy
+# Introduction to the Brando Taxonomy
 
-The **BrandoLang Taxonomy** provides a structured and hierarchical vocabulary for defining and managing your brand's guidelines. It’s designed to capture every aspect of your brand's **Research, Strategy, Visual Identity, Verbal Identity, and Application**, ensuring that every element of your brand is consistently represented across all platforms, whether it's human designed or AI generated content.
+The **Brando Taxonomy** provides a structured and hierarchical vocabulary for defining and managing your brand's guidelines. It’s designed to capture every aspect of your brand's **Research, Strategy, Visual Identity, Verbal Identity, and Application**, ensuring that every element of your brand is consistently represented across all platforms, whether it's human designed or AI generated content.
 
-Using BrandoLang Taxonomy, ensures that your brand's identity is clearly articulated, making it easier for internal teams, partners, and AI systems to maintain consistency and alignment with your brand’s values and messaging.
+Using Brando Taxonomy, ensures that your brand's identity is clearly articulated, making it easier for internal teams, partners, and AI systems to maintain consistency and alignment with your brand’s values and messaging.
 
-## Why Use the BrandoLang Taxonomy?
+## Why Use the Brando Taxonomy?
 
-The BrandoLang Taxonomy serves as a **universal language** for defining brand guidelines, providing:
+The Brando Taxonomy serves as a **universal language** for defining brand guidelines, providing:
 
 - **Consistency**: Establishes a unified structure for how brand elements should be represented and applied.
 - **Scalability**: Adapts to the evolving needs of your brand, allowing you to add new elements or categories as needed.
 - **Integration**: Enables seamless integration with design workflows, content management systems, generative AI chat systems, and collaboration tools.
 
-# The Core Categories of BrandoLang Taxonomy
+# The Core Categories of Brando Taxonomy
 
-The BrandoLang Taxonomy is organised into five main categories, each covering a critical aspect of your brand guidelines:
+The Brando Taxonomy is organised into five main categories, each covering a critical aspect of your brand guidelines:
 
 ## 1. Brand Strategy
 
@@ -139,15 +139,15 @@ The **Application** category outlines how brand elements are used across various
 | `digital_signage`             | String     | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
 | `generative_ai`               | String     | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes for content creation. |
 
-## Extending the BrandoLang Taxonomy
+## Extending the Brando Taxonomy
 
 BrandoLang’s taxonomy is **extensible**, allowing you to add new elements, fields, or categories as your brand evolves. This ensures that your brand guidelines remain relevant and comprehensive, even as your brand adapts to new opportunities or markets.
 
 For example, if your brand introduces a new product line, you can extend the taxonomy to include new application elements such as `packaging_guidelines` or `event_branding`.
 
-## **Hierarchical Structure of the BrandoLang Taxonomy**
+## **Hierarchical Structure of the Brando Taxonomy**
 
-The BrandoLang Taxonomy is designed to be **hierarchical**, meaning that each category and field can be further divided into more specific elements. This structure allows for a clear and detailed representation of brand guidelines.
+The Brando Taxonomy is designed to be **hierarchical**, meaning that each category and field can be further divided into more specific elements. This structure allows for a clear and detailed representation of brand guidelines.
 
 ### **Hierarchy Example: Visual Identity**
 #### **YAML Example: Visual Identity**
@@ -313,24 +313,24 @@ visual_identity:
 
 In this example, `visual_identity` is the parent category, and `logo`, `colours`, `typography`, `photography` etc are subcategories. This hierarchical structure makes it easy to manage and navigate brand elements.
 
-## **Data Types in BrandoLang Taxonomy**
+## **Data Types in Brando Taxonomy**
 
-The BrandoLang Taxonomy supports several data types to ensure flexibility and clarity in defining brand guidelines:
+The Brando Taxonomy supports several data types to ensure flexibility and clarity in defining brand guidelines:
 
 - **String**: Used for text entries, such as brand values, mission statements, or colour codes.
 - **Array**: Used for lists, such as core values, target audiences, or preferred vocabulary.
 - **Object**: Represents a group of related elements, such as logo guidelines or storytelling principles.
 - **Boolean**: Used for true/false statements, such as whether a particular image style is mandatory.
 
-## **Best Practices for Using the BrandoLang Taxonomy**
+## **Best Practices for Using the Brando Taxonomy**
 
 - **Start Broad, Then Go Deep**: Begin with the main categories (e.g., Strategy, Visual Identity) and then add more detail as needed.
 - **Keep It Consistent**: Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines.
 - **Review and Update Regularly**: As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant.
 
-### **Example of a Complete BrandoLang Taxonomy**
+### **Example of a Complete Brando Taxonomy**
 
-#### **YAML Example: Best Practices and Complete BrandoLang Taxonomy**
+#### **YAML Example: Best Practices and Complete Brando Taxonomy**
 
 ```yaml
 brandoLang_taxonomy:
@@ -408,7 +408,7 @@ brandoLang_taxonomy:
         quality_assurance: "Ensure content reflects the brand’s tone of voice and visual identity."
 ```
 
-#### **JSON Example: Best Practices and Complete BrandoLang Taxonomy**
+#### **JSON Example: Best Practices and Complete Brando Taxonomy**
 
 ```json
 {
@@ -526,6 +526,6 @@ brandoLang_taxonomy:
 
 ## **Footnote**
 
-The BrandoLang Taxonomy provides a robust, flexible, and structured approach to managing brand guidelines. It enables organisations to define and maintain a consistent brand identity across all touchpoints, whether in human-generated content, design elements, or AI-driven outputs.
+The Brando Taxonomy provides a robust, flexible, and structured approach to managing brand guidelines. It enables organisations to define and maintain a consistent brand identity across all touchpoints, whether in human-generated content, design elements, or AI-driven outputs.
 
-By using the BrandoLang Taxonomy, you ensure that your brand’s guidelines are always clear, organised, and ready to be implemented, no matter how your brand evolves over time.
+By using the Brando Taxonomy, you ensure that your brand’s guidelines are always clear, organised, and ready to be implemented, no matter how your brand evolves over time.
