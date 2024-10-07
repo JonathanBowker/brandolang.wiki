@@ -31,12 +31,12 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 | `target_audience`         | String               | Details about the primary and secondary audiences the brand aims to reach, including demographics, psychographics, and needs. |
 | `brand_story`             | String               | The narrative that captures the brand’s history, evolution, and the journey that shaped its identity. |
 | `unique_selling_proposition` | String     | A statement that highlights the brand's unique selling proposition (USP) benefits and why it's different from competitors. |
-| `brand_tone_voice`    | String               | An overview of how the brand communicates, including tone descriptors (e.g., "authoritative," "casual") and examples. |
+| `brand_tone_and_voice`    | String               | An overview of how the brand communicates, including tone descriptors (e.g., "authoritative," "casual") and examples. |
 | `brand_architecture`      | String               | The structure of how the brand’s various products, sub-brands, or services relate to each other (e.g., branded house, house of brands). |
 | `competitor_analysis`    | String               | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
 | `customer_insights`       | String               | Research and insights about customer preferences, needs, pain points, and behaviours that inform the brand's strategy. |
 | `company_analysis`        | String               | An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities, ensuring alignment with the brand strategy. |
-| `brand_goals_objectives` | String           | Short-term and long-term goals that the brand aims to achieve, including measurable KPIs. |
+| `brand_goals_and_objectives` | String           | Short-term and long-term goals that the brand aims to achieve, including measurable KPIs. |
 | `brand_tagline`           | String               | A concise, memorable phrase that encapsulates the essence of the brand's message. |
 | `market_analysis`         | String               | An overview of the brand’s market landscape, including trends, opportunities, and threats. |
 | `value_proposition`       | String               | A clear explanation of the benefits and value the brand offers to its customers. |
@@ -59,17 +59,17 @@ The **Visual Identity** category covers all the elements that define how your br
 | `imagery`                   | String     | Guidelines for photography, illustrations, and other imagery styles that represent the brand’s visual identity. |
 | `photography`               | String     | Comprehensive guidelines for how photography should represent the brand, including style, composition, lighting, subjects, and post-processing techniques. |
 | `iconography`               | String     | Rules and specifications for using icons, including sizes, styles, colours, and contexts of use. |
-| `patterns_textures`     | String     | Approved patterns, textures, and background elements, with details on how to apply them across various brand materials. |
-| `animations_motion`     | String     | Guidelines for using animations and motion graphics, including preferred styles, transition effects, and animation speed. |
+| `patterns_and_textures`     | String     | Approved patterns, textures, and background elements, with details on how to apply them across various brand materials. |
+| `animations_and_motion`     | String     | Guidelines for using animations and motion graphics, including preferred styles, transition effects, and animation speed. |
 | `illustrations`             | String     | Details about the brand's illustration style, including line weights, colours, and subject matter. |
 | `infographics`              | String     | Rules for creating infographics, including colour schemes, typography, icon usage, and data representation styles. |
-| `layout_grids`          | String     | Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials. |
-| `buttons_ctas`          | String     | Specifications for button styles, call-to-action (CTA) elements, hover effects, and interaction states. |
-| `charts_graphs`         | String     | Instructions for maintaining consistency in data visualisations, including colour schemes, fonts, and line styles. |
+| `layout_and_grids`          | String     | Guidelines for using grids, margins, padding, and spacing to maintain consistent layouts across different materials. |
+| `buttons_and_ctas`          | String     | Specifications for button styles, call-to-action (CTA) elements, hover effects, and interaction states. |
+| `charts_and_graphs`         | String     | Instructions for maintaining consistency in data visualisations, including colour schemes, fonts, and line styles. |
 | `backgrounds`               | String     | Approved background styles, colours, gradients, and patterns that can be used in brand materials. |
 | `video_style`               | String     | Guidelines for video content, including video resolution, frame rates, overlay styles, and overall branding in videos. |
-| `borders_lines`         | String     | Rules for using borders, lines, and dividers, including thickness, colour, and style. |
-| `shadow_lighting`       | String     | Guidelines for applying shadows and lighting effects to maintain a consistent visual identity. |
+| `borders_and_lines`         | String     | Rules for using borders, lines, and dividers, including thickness, colour, and style. |
+| `shadow_and_lighting`       | String     | Guidelines for applying shadows and lighting effects to maintain a consistent visual identity. |
 | `image_filters`             | String     | Specifications for using filters and overlays on imagery to ensure consistency in visual tone. |
 | `watermarks`                | String     | Instructions on how and where to apply watermarks to protect brand assets without overpowering the imagery. |
 | `3d_elements`               | String     | Guidelines for incorporating 3D elements, including style, colours, and how they interact with other visual elements. |
@@ -103,7 +103,7 @@ The **Verbal Identity** category captures how your brand communicates through la
 | `video_script_guidelines`     | String     | Rules for maintaining brand voice and messaging in video scripts, voiceovers, or subtitles. |
 | `podcast_transcription_tone`  | String     | Guidelines for how the brand's tone should be reflected in podcast transcriptions or summaries. |
 | `testimonial_format`          | String     | Standardised phrasing and tone for presenting customer testimonials and case studies. |
-| `quotes_taglines`         | String     | Approved quotes, taglines, and short-form messaging that encapsulate the brand’s identity. |
+| `quotes_and_taglines`         | String     | Approved quotes, taglines, and short-form messaging that encapsulate the brand’s identity. |
 | `internal_communications_tone` | String    | Guidelines for how the brand's tone should be reflected in internal communications such as emails, memos, and employee newsletters. |
 | `external_communications_tone` | String    | Rules for maintaining brand tone in external communications such as PR statements, investor relations, and partnerships. |
 
@@ -119,23 +119,23 @@ The **Application** category outlines how brand elements are used across various
 | `marketing_materials`         | String     | Rules for using brand elements in brochures, posters, flyers, and advertisements. |
 | `digital_platforms`           | String     | Guidelines for applying brand identity on websites, mobile apps, email templates, and other digital interfaces. |
 | `internal_communications`     | String     | How to apply brand elements in internal communications such as employee emails, newsletters, presentations, and memos. |
-| `presentations_slides`    | String     | Guidelines for using brand elements in PowerPoint, Google Slides, or other presentation software. |
-| `packaging_labels`        | String     | Rules for applying brand elements to product packaging, labels, and unboxing experiences. |
-| `events_sponsorships`     | String     | Guidelines for representing the brand at events, conferences, trade shows, and sponsorships, including booth design, banners, and promotional materials. |
-| `merchandise_swag`        | String     | Instructions for applying brand elements on branded merchandise, clothing, accessories, and giveaway items. |
+| `presentations_and_slides`    | String     | Guidelines for using brand elements in PowerPoint, Google Slides, or other presentation software. |
+| `packaging_and_labels`        | String     | Rules for applying brand elements to product packaging, labels, and unboxing experiences. |
+| `events_and_sponsorships`     | String     | Guidelines for representing the brand at events, conferences, trade shows, and sponsorships, including booth design, banners, and promotional materials. |
+| `merchandise_and_swag`        | String     | Instructions for applying brand elements on branded merchandise, clothing, accessories, and giveaway items. |
 | `advertising_campaigns`       | String     | Guidelines for incorporating brand elements in digital ads, print ads, billboards, and radio/TV commercials. |
 | `recruitment_materials`       | String     | Standards for applying the brand identity in job postings, recruitment videos, onboarding kits, and career pages. |
-| `training_e-learning`     | String     | Guidelines for using brand elements in training materials, e-learning modules, and educational resources. |
-| `press_releases_pr`       | String     | Rules for incorporating brand identity in press releases, media kits, public statements, and interviews. |
+| `training_and_e-learning`     | String     | Guidelines for using brand elements in training materials, e-learning modules, and educational resources. |
+| `press_releases_and_pr`       | String     | Rules for incorporating brand identity in press releases, media kits, public statements, and interviews. |
 | `investor_relations`          | String     | Guidelines for applying brand elements in investor presentations, annual reports, and shareholder communications. |
-| `videos_webinars`         | String     | Specifications for using brand elements in video content, webinars, tutorials, and other multimedia formats. |
-| `podcasts_audio_content`  | String     | Guidelines for maintaining brand identity in podcast episodes, intros/outros, and other audio content. |
+| `videos_and_webinars`         | String     | Specifications for using brand elements in video content, webinars, tutorials, and other multimedia formats. |
+| `podcasts_and_audio_content`  | String     | Guidelines for maintaining brand identity in podcast episodes, intros/outros, and other audio content. |
 | `physical_spaces`             | String     | Standards for representing the brand in physical environments like offices, retail stores, pop-up shops, and branded environments. |
 | `packaging_designs`           | String     | Detailed instructions for using brand elements in product packaging, including boxes, bags, wrapping, and inserts. |
 | `customer_support_materials`  | String     | Guidelines for applying brand identity in customer support scripts, FAQs, help desk articles, and live chat interactions. |
-| `web_banners_ads`         | String     | Rules for incorporating brand elements in web banners, display ads, and retargeting ads across different platforms. |
+| `web_banners_and_ads`         | String     | Rules for incorporating brand elements in web banners, display ads, and retargeting ads across different platforms. |
 | `branded_documents`           | String     | Guidelines for creating branded documents such as letterheads, invoices, reports, contracts, and forms. |
-| `employee_handbooks_guides` | String   | Standards for applying brand elements in employee handbooks, training manuals, and company guides. |
+| `employee_handbooks_and_guides` | String   | Standards for applying brand elements in employee handbooks, training manuals, and company guides. |
 | `digital_signage`             | String     | Instructions for using brand elements in digital signage for events, offices, and public spaces. |
 | `generative_ai`               | String     | Guidelines for applying brand identity when using generative AI, including prompt templates, validation rules, and quality assurance processes for content creation. |
 
@@ -209,7 +209,7 @@ visual_identity:
   infographics:
     colour_scheme: "Use primary and secondary colours."
     font: "Roboto Bold for titles, Open Sans Regular for body text."
-  animations_motion:
+  animations_and_motion:
     speed: "Smooth and moderate speed, between 2-3 seconds."
     transitions: "Fade-in and slide-left transitions."
   video_style:
@@ -298,7 +298,7 @@ visual_identity:
       "colour_scheme": "Use primary and secondary colours.",
       "font": "Roboto Bold for titles, Open Sans Regular for body text."
     },
-    "animations_motion": {
+    "animations_and_motion": {
       "speed": "Smooth and moderate speed, between 2-3 seconds.",
       "transitions": "Fade-in and slide-left transitions."
     },
@@ -337,7 +337,7 @@ brando_taxonomy:
   best_practices:
     - Start_Broad_Then_Go_Deep: "Begin with the main categories (e.g., Strategy, Visual Identity) and then add more detail as needed."
     - Keep_It_Consistent: "Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines."
-    - Review_Update_Regularly: "As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant."
+    - Review_and_Update_Regularly: "As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant."
 
   taxonomy_example:
     strategy:
@@ -421,7 +421,7 @@ brando_taxonomy:
         "Keep_It_Consistent": "Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines."
       },
       {
-        "Review_Update_Regularly": "As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant."
+        "Review_and_Update_Regularly": "As your brand evolves, review the taxonomy periodically to ensure it remains up-to-date and relevant."
       }
     ],
     "taxonomy_example": {
