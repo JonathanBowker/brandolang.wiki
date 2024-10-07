@@ -24,26 +24,26 @@ The **Brand Strategy** category defines the fundamental elements of your brand�
 |:--------------------------|:--------------------|:--------------------------------------------------------------------|
 | `mission`                 | String               | The brand's overarching purpose, defining why it exists and what it aims to achieve. |
 | `vision`                  | String               | The long-term goals and aspirations that the brand strives to accomplish in the future. |
-| `values`                  | Array of Strings     | The core principles and beliefs that guide the brand's actions, decisions, and messaging. |
-| `positioning`             | Object               | The brand's positioning in the market, including how it differentiates itself from competitors and resonates with customers. |
-| `brand_personality`       | Object               | Characteristics that describe the brand as if it were a person, including traits like "friendly," "innovative," or "trustworthy." |
+| `values`                  | String     | The core principles and beliefs that guide the brand's actions, decisions, and messaging. |
+| `positioning`             | String               | The brand's positioning in the market, including how it differentiates itself from competitors and resonates with customers. |
+| `brand_personality`       | String               | Characteristics that describe the brand as if it were a person, including traits like "friendly," "innovative," or "trustworthy." |
 | `brand_promise`           | String               | A concise statement that captures the brand's commitment to its customers and what they can expect. |
-| `target_audience`         | Object               | Details about the primary and secondary audiences the brand aims to reach, including demographics, psychographics, and needs. |
+| `target_audience`         | String               | Details about the primary and secondary audiences the brand aims to reach, including demographics, psychographics, and needs. |
 | `brand_story`             | String               | The narrative that captures the brand’s history, evolution, and the journey that shaped its identity. |
 | `unique_selling_proposition` | String     | A statement that highlights the brand's unique selling proposition (USP) benefits and why it's different from competitors. |
-| `brand_tone_and_voice`    | Object               | An overview of how the brand communicates, including tone descriptors (e.g., "authoritative," "casual") and examples. |
-| `brand_architecture`      | Object               | The structure of how the brand’s various products, sub-brands, or services relate to each other (e.g., branded house, house of brands). |
-| `competitor_analysis`    | Object               | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
-| `customer_insights`       | Object               | Research and insights about customer preferences, needs, pain points, and behaviours that inform the brand's strategy. |
-| `company_analysis`        | Object               | An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities, ensuring alignment with the brand strategy. |
-| `brand_goals_and_objectives` | Object           | Short-term and long-term goals that the brand aims to achieve, including measurable KPIs. |
+| `brand_tone_and_voice`    | String               | An overview of how the brand communicates, including tone descriptors (e.g., "authoritative," "casual") and examples. |
+| `brand_architecture`      | String               | The structure of how the brand’s various products, sub-brands, or services relate to each other (e.g., branded house, house of brands). |
+| `competitor_analysis`    | String               | Insights into competitors, including their strengths, weaknesses, market position, and strategies. |
+| `customer_insights`       | String               | Research and insights about customer preferences, needs, pain points, and behaviours that inform the brand's strategy. |
+| `company_analysis`        | String               | An in-depth analysis of the company's strengths, weaknesses, opportunities, and unique capabilities, ensuring alignment with the brand strategy. |
+| `brand_goals_and_objectives` | String           | Short-term and long-term goals that the brand aims to achieve, including measurable KPIs. |
 | `brand_tagline`           | String               | A concise, memorable phrase that encapsulates the essence of the brand's message. |
-| `market_analysis`         | Object               | An overview of the brand’s market landscape, including trends, opportunities, and threats. |
-| `value_proposition`       | Object               | A clear explanation of the benefits and value the brand offers to its customers. |
-| `brand_experience`        | Object               | Guidelines on how the brand should be experienced across different touchpoints, ensuring consistency in how it feels and interacts with its audience. |
-| `emotional_benefits`      | Array of Strings     | The emotional advantages or feelings that customers should associate with the brand. |
-| `functional_benefits`     | Array of Strings     | The practical and tangible benefits that the brand offers to its customers. |
-| `key_messages`            | Array of Strings     | The main points or messages that the brand wants to communicate consistently across all platforms. |
+| `market_analysis`         | String               | An overview of the brand’s market landscape, including trends, opportunities, and threats. |
+| `value_proposition`       | String               | A clear explanation of the benefits and value the brand offers to its customers. |
+| `brand_experience`        | String               | Guidelines on how the brand should be experienced across different touchpoints, ensuring consistency in how it feels and interacts with its audience. |
+| `emotional_benefits`      | String     | The emotional advantages or feelings that customers should associate with the brand. |
+| `functional_benefits`     | String     | The practical and tangible benefits that the brand offers to its customers. |
+| `key_messages`            | String     | The main points or messages that the brand wants to communicate consistently across all platforms. |
 
 
 ## **2. Visual Identity**
