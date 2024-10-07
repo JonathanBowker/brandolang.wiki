@@ -333,7 +333,7 @@ The Brando Taxonomy supports several data types to ensure flexibility and clarit
 #### **YAML Example: Best Practices and Complete Brando Taxonomy**
 
 ```yaml
-brandoLang_taxonomy:
+brando_taxonomy:
   best_practices:
     - Start_Broad_Then_Go_Deep: "Begin with the main categories (e.g., Strategy, Visual Identity) and then add more detail as needed."
     - Keep_It_Consistent: "Ensure that the taxonomy is used consistently across all brand elements, whether defining colours, tone of voice, or application guidelines."
@@ -412,7 +412,7 @@ brandoLang_taxonomy:
 
 ```json
 {
-  "brandoLang_taxonomy": {
+  "brando_taxonomy": {
     "best_practices": [
       {
         "Start_Broad_Then_Go_Deep": "Begin with the main categories (e.g., Strategy, Visual Identity) and then add more detail as needed."
