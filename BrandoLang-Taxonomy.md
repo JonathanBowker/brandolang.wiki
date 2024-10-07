@@ -1,8 +1,8 @@
 # Introduction to the Brando Taxonomy
 
-The **Brando Taxonomy** provides a structured and hierarchical vocabulary for defining and managing your brand's guidelines. It’s designed to capture every aspect of your brand's **Research, Strategy, Visual Identity, Verbal Identity, and Application**, ensuring that every element of your brand is consistently represented across all platforms, whether it's human designed or AI generated content.
+The **Brando Taxonomy** provides a structured and hierarchical vocabulary for defining and managing your brand's guidelines. It’s designed to capture every aspect of your brand's **Strategy, Visual Identity, and Verbal Identity** at a granular level. This ensures that your brand is consistently represented across all platforms, whether it's in human-designed or AI-generated content.
 
-Using Brando Taxonomy, ensures that your brand's identity is clearly articulated, making it easier for internal teams, partners, and AI systems to maintain consistency and alignment with your brand’s values and messaging.
+Using Brando Taxonomy ensures that your brand's identity is clearly articulated, making it easier for internal teams, partners, and AI systems to maintain consistency and alignment with your brand’s values and messaging.
 
 ## Why Use the Brando Taxonomy?
 
